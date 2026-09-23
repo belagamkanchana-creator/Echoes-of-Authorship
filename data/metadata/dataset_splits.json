@@ -1,0 +1,70 @@
+{
+  "primary_dataset": "xsum",
+  "secondary_dataset": "yelp",
+  "versions_per_complete_chain": 22,
+  "datasets": {
+    "xsum": {
+      "train_file": "data/raw/xsum/xsum_train.csv",
+      "test_file": "data/raw/xsum/xsum_paraphrased.csv",
+      "train_rows": 3243,
+      "test_rows": 70388,
+      "test_original_texts": 3228,
+      "complete_chains": 3005,
+      "complete_chain_pct": 93.1
+    },
+    "yelp": {
+      "train_file": "data/raw/yelp/yelp_train.csv",
+      "test_file": "data/raw/yelp/yelp_paraphrased.csv",
+      "train_rows": 3344,
+      "test_rows": 72847,
+      "test_original_texts": 3320,
+      "complete_chains": 3232,
+      "complete_chain_pct": 97.3
+    },
+    "eli5": {
+      "train_file": "data/raw/eli5/eli5_train.csv",
+      "test_file": "data/raw/eli5/eli5_paraphrased.csv",
+      "train_rows": 3181,
+      "test_rows": 69270,
+      "test_original_texts": 3160,
+      "complete_chains": 3066,
+      "complete_chain_pct": 97.0
+    },
+    "cmv": {
+      "train_file": "data/raw/cmv/cmv_train.csv",
+      "test_file": "data/raw/cmv/cmv_paraphrased.csv",
+      "train_rows": 1666,
+      "test_rows": 35405,
+      "test_original_texts": 1626,
+      "complete_chains": 1490,
+      "complete_chain_pct": 91.6
+    },
+    "tldr": {
+      "train_file": "data/raw/tldr/tldr_train.csv",
+      "test_file": "data/raw/tldr/tldr_paraphrased.csv",
+      "train_rows": 2559,
+      "test_rows": 53519,
+      "test_original_texts": 2444,
+      "complete_chains": 2333,
+      "complete_chain_pct": 95.5
+    },
+    "wp": {
+      "train_file": "data/raw/wp/wp_train.csv",
+      "test_file": "data/raw/wp/wp_paraphrased.csv",
+      "train_rows": 2754,
+      "test_rows": 58417,
+      "test_original_texts": 2768,
+      "complete_chains": 1922,
+      "complete_chain_pct": 69.4
+    },
+    "sci_gen": {
+      "train_file": "data/raw/sci_gen/sci_gen_train.csv",
+      "test_file": "data/raw/sci_gen/sci_gen_paraphrased.csv",
+      "train_rows": 2780,
+      "test_rows": 60166,
+      "test_original_texts": 2797,
+      "complete_chains": 1634,
+      "complete_chain_pct": 58.4
+    }
+  }
+}
