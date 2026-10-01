@@ -4,9 +4,9 @@ A Ship of Theseus study of iterative LLM paraphrasing: **T0 → T1 → T2 → T3
 
 ## Team
 
-- Vivida Siddegowda Mallesh
+- Vivida Siddegowda Mallesh [https://github.com/VividaSMallesh]
 - Kanchana Mala Belagum ([@belagamkanchana-creator](https://github.com/belagamkanchana-creator))
-- Dhanush Murdur Hemath
+- Dhanush Murdur Hemath 
 - Mansa Vijay Patidar ([@MansaPatidar1](https://github.com/MansaPatidar1))
 
 ## Data
