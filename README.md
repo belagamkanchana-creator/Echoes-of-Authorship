@@ -31,3 +31,14 @@ Each folder has two files:
 **source:** Human, or one of 6 LLMs (OpenAI, PaLM, LLAMA, Tsinghua, BigScience, Eleuther-AI).
 
 **version_name:** `original` = T0, `chatgpt` = T1, `chatgpt_chatgpt` = T2, `chatgpt_chatgpt_chatgpt` = T3. The same pattern applies to `palm`, `dipper`, `dipper(low)`, `dipper(high)`, `pegasus(full)` and `pegasus(slight)`.
+## How to run
+pip install -r requirements.txt
+python -m spacy download en_core_web_sm
+python selftest.py
+python run_experiments.py lexical    # BLEU / ROUGE, all documents
+python run_experiments.py style      # stylometric features, all documents
+python run_experiments.py semantic   # SBERT + BERTScore (sampled)
+python run_experiments.py syntax     # POS + dependency depth (sampled)
+
+Then run the notebooks in `notebooks/`: 01 data exploration, 02 baseline similarity, 03 stylometry.
+The corpus CSVs live in `data/<name>/`; results are written to `experiments/` and `figures/`.
