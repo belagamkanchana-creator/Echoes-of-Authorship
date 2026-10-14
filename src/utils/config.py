@@ -16,3 +16,24 @@ DOMAINS = {
 }
 
 SEED = 42
+
+# ---- where results are saved --------------------------------------------------
+RESULTS_DIR = "experiments"
+BASELINE_DIR = f"{RESULTS_DIR}/baseline_results"
+STYLE_DIR = f"{RESULTS_DIR}/stylometry_results"
+FIG_DIR = "figures"
+
+# ---- how many documents (keys) each step uses per dataset ----------------------
+# None = every document. The cheap steps (BLEU/ROUGE, stylometric features) use all
+# data; the neural / parser steps use a fixed random sample (same seed, nested, so the
+# BERTScore sample is a subset of the SBERT sample).
+N_KEYS_LEXICAL = None     # BLEU, ROUGE
+N_KEYS_STYLE = None       # sentence length, TTR, punctuation, ...
+N_KEYS_SEMANTIC = 60      # SBERT cosine
+N_KEYS_BERTSCORE = 20     # BERTScore (slowest)
+N_KEYS_SYNTAX = 60        # spaCy POS + dependency depth
+
+MAX_WORDS = 200           # texts are cut to their first 200 words for BERTScore and spaCy
+SBERT_MODEL = "all-MiniLM-L6-v2"
+BERTSCORE_MODEL = "distilbert-base-uncased"
+SPACY_MODEL = "en_core_web_sm"

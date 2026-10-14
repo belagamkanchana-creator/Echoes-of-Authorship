@@ -1,0 +1,8 @@
+paraphraser,chains_total,chains_complete,pct_complete
+chatgpt,3198,3184,99.6
+dipper,3228,3227,100.0
+dipper(high),3228,3227,100.0
+dipper(low),3228,3227,100.0
+palm,3074,3053,99.3
+pegasus(full),3221,3220,100.0
+pegasus(slight),3228,3227,100.0
