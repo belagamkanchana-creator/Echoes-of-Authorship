@@ -1,8 +1,0 @@
-paraphraser,chains_total,chains_complete,pct_complete
-chatgpt,2421,2416,99.8
-dipper,2444,2444,100.0
-dipper(high),2444,2444,100.0
-dipper(low),2444,2444,100.0
-palm,2417,2359,97.6
-pegasus(full),2444,2444,100.0
-pegasus(slight),2444,2444,100.0
