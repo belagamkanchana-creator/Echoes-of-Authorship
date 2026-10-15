@@ -86,8 +86,11 @@ def run_semantic(df, name, args):
         print(f"   {int(mask.sum()):,} pairs for BERTScore")
         pairs.loc[mask, "bertscore_f1"] = S.bertscore_f1(
             pairs.loc[mask, "ref"], pairs.loc[mask, "hyp"], C.BERTSCORE_MODEL)
-    floor = S.random_pair_similarity(emb, index, rows[rows["level"] == 0], seed=C.SEED)
-    pd.DataFrame({"dataset": [name], "sbert_floor": [floor]}).to_csv(
+    t0_rows = rows[rows["level"] == 0]
+    floor = S.random_pair_similarity(emb, index, t0_rows, seed=C.SEED)
+    bfloor = float("nan") if args.no_bertscore else S.random_pair_bertscore(
+        t0_rows, seed=C.SEED, model_type=C.BERTSCORE_MODEL)
+    pd.DataFrame({"dataset": [name], "sbert_floor": [floor], "bertscore_floor": [bfloor]}).to_csv(
         f"{args.out}/baseline_results/floor_sbert_{name}.csv", index=False)
     res = pairs.drop(columns=["ref", "hyp"])
     res.insert(0, "dataset", name)
