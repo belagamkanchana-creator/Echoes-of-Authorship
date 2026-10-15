@@ -54,3 +54,19 @@ def bertscore_f1(refs, hyps, model_type: str = "distilbert-base-uncased", num_la
     _, _, f1 = score(c, r, model_type=model_type, num_layers=num_layers,
                      batch_size=batch_size, verbose=True)
     return f1.numpy()
+
+
+def random_pair_bertscore(t0_rows: pd.DataFrame, n: int = 200, seed: int = 42,
+                          model_type: str = "distilbert-base-uncased", num_layers: int = 5,
+                          batch_size: int = 32, max_words: int = 200) -> float:
+    """Mean BERTScore F1 between two ORIGINAL texts from different documents.
+    Raw BERTScore stays high even for unrelated texts, so this floor is used to
+    rescale it (retention = (F1 - floor) / (1 - floor))."""
+    rng = np.random.default_rng(seed)
+    texts = t0_rows["text"].to_numpy()
+    keys = t0_rows["key"].to_numpy()
+    i = rng.integers(0, len(texts), n)
+    j = rng.integers(0, len(texts), n)
+    ok = keys[i] != keys[j]
+    f1 = bertscore_f1(list(texts[i[ok]]), list(texts[j[ok]]), model_type, num_layers, batch_size, max_words)
+    return float(np.mean(f1))
