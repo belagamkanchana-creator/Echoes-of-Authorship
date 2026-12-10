@@ -1,4 +1,4 @@
-Echoes of Authorship: Unmasking the Machine in Paraphrased Text
+## Echoes of Authorship: Unmasking the Machine in Paraphrased Text
 
 What happens to a writer's identity when AI paraphrases their text again and again?
 
