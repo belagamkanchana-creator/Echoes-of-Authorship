@@ -1,0 +1,1025 @@
+scope,dataset,label,family,t,retention
+dataset,cmv,All,lexical,0,1.0
+dataset,cmv,All,lexical,1,0.4719
+dataset,cmv,All,lexical,2,0.3972
+dataset,cmv,All,lexical,3,0.3522
+dataset,cmv,All,semantic,0,1.0
+dataset,cmv,All,semantic,1,0.6158
+dataset,cmv,All,semantic,2,0.555
+dataset,cmv,All,semantic,3,0.5204
+dataset,cmv,All,structure,0,1.0
+dataset,cmv,All,structure,1,0.4976
+dataset,cmv,All,structure,2,0.4199
+dataset,cmv,All,structure,3,0.3604
+dataset,cmv,All,style,0,1.0
+dataset,cmv,All,style,1,0.5554
+dataset,cmv,All,style,2,0.463
+dataset,cmv,All,style,3,0.4
+dataset,cmv,ChatGPT,lexical,0,1.0
+dataset,cmv,ChatGPT,lexical,1,0.3366
+dataset,cmv,ChatGPT,lexical,2,0.2984
+dataset,cmv,ChatGPT,lexical,3,0.2646
+dataset,cmv,ChatGPT,semantic,0,1.0
+dataset,cmv,ChatGPT,semantic,1,0.645
+dataset,cmv,ChatGPT,semantic,2,0.6075
+dataset,cmv,ChatGPT,semantic,3,0.5848
+dataset,cmv,ChatGPT,structure,0,1.0
+dataset,cmv,ChatGPT,structure,1,0.4143
+dataset,cmv,ChatGPT,structure,2,0.3566
+dataset,cmv,ChatGPT,structure,3,0.3288
+dataset,cmv,ChatGPT,style,0,1.0
+dataset,cmv,ChatGPT,style,1,0.5248
+dataset,cmv,ChatGPT,style,2,0.4788
+dataset,cmv,ChatGPT,style,3,0.4473
+dataset,cmv,Dipper,lexical,0,1.0
+dataset,cmv,Dipper,lexical,1,0.3248
+dataset,cmv,Dipper,lexical,2,0.2357
+dataset,cmv,Dipper,lexical,3,0.183
+dataset,cmv,Dipper,semantic,0,1.0
+dataset,cmv,Dipper,semantic,1,0.5765
+dataset,cmv,Dipper,semantic,2,0.5008
+dataset,cmv,Dipper,semantic,3,0.4447
+dataset,cmv,Dipper,structure,0,1.0
+dataset,cmv,Dipper,structure,1,0.3309
+dataset,cmv,Dipper,structure,2,0.2858
+dataset,cmv,Dipper,structure,3,0.2194
+dataset,cmv,Dipper,style,0,1.0
+dataset,cmv,Dipper,style,1,0.6047
+dataset,cmv,Dipper,style,2,0.5185
+dataset,cmv,Dipper,style,3,0.4423
+dataset,cmv,Dipper (high),lexical,0,1.0
+dataset,cmv,Dipper (high),lexical,1,0.0339
+dataset,cmv,Dipper (high),lexical,2,-0.0002
+dataset,cmv,Dipper (high),lexical,3,-0.0266
+dataset,cmv,Dipper (high),semantic,0,1.0
+dataset,cmv,Dipper (high),semantic,1,0.0388
+dataset,cmv,Dipper (high),semantic,2,-0.0159
+dataset,cmv,Dipper (high),semantic,3,-0.0427
+dataset,cmv,Dipper (high),structure,0,1.0
+dataset,cmv,Dipper (high),structure,1,0.128
+dataset,cmv,Dipper (high),structure,2,0.0518
+dataset,cmv,Dipper (high),structure,3,-0.044
+dataset,cmv,Dipper (high),style,0,1.0
+dataset,cmv,Dipper (high),style,1,0.0041
+dataset,cmv,Dipper (high),style,2,-0.1749
+dataset,cmv,Dipper (high),style,3,-0.3387
+dataset,cmv,Dipper (low),lexical,0,1.0
+dataset,cmv,Dipper (low),lexical,1,0.6638
+dataset,cmv,Dipper (low),lexical,2,0.5629
+dataset,cmv,Dipper (low),lexical,3,0.502
+dataset,cmv,Dipper (low),semantic,0,1.0
+dataset,cmv,Dipper (low),semantic,1,0.7843
+dataset,cmv,Dipper (low),semantic,2,0.7242
+dataset,cmv,Dipper (low),semantic,3,0.6893
+dataset,cmv,Dipper (low),structure,0,1.0
+dataset,cmv,Dipper (low),structure,1,0.6686
+dataset,cmv,Dipper (low),structure,2,0.5791
+dataset,cmv,Dipper (low),structure,3,0.5093
+dataset,cmv,Dipper (low),style,0,1.0
+dataset,cmv,Dipper (low),style,1,0.7558
+dataset,cmv,Dipper (low),style,2,0.704
+dataset,cmv,Dipper (low),style,3,0.6891
+dataset,cmv,PaLM2,lexical,0,1.0
+dataset,cmv,PaLM2,lexical,1,0.4297
+dataset,cmv,PaLM2,lexical,2,0.3537
+dataset,cmv,PaLM2,lexical,3,0.3237
+dataset,cmv,PaLM2,semantic,0,1.0
+dataset,cmv,PaLM2,semantic,1,0.6461
+dataset,cmv,PaLM2,semantic,2,0.5943
+dataset,cmv,PaLM2,semantic,3,0.5733
+dataset,cmv,PaLM2,structure,0,1.0
+dataset,cmv,PaLM2,structure,1,0.4642
+dataset,cmv,PaLM2,structure,2,0.3698
+dataset,cmv,PaLM2,structure,3,0.3365
+dataset,cmv,PaLM2,style,0,1.0
+dataset,cmv,PaLM2,style,1,0.5757
+dataset,cmv,PaLM2,style,2,0.5197
+dataset,cmv,PaLM2,style,3,0.4981
+dataset,cmv,Pegasus (full),lexical,0,1.0
+dataset,cmv,Pegasus (full),lexical,1,0.605
+dataset,cmv,Pegasus (full),lexical,2,0.4989
+dataset,cmv,Pegasus (full),lexical,3,0.4526
+dataset,cmv,Pegasus (full),semantic,0,1.0
+dataset,cmv,Pegasus (full),semantic,1,0.698
+dataset,cmv,Pegasus (full),semantic,2,0.6157
+dataset,cmv,Pegasus (full),semantic,3,0.5856
+dataset,cmv,Pegasus (full),structure,0,1.0
+dataset,cmv,Pegasus (full),structure,1,0.5747
+dataset,cmv,Pegasus (full),structure,2,0.4748
+dataset,cmv,Pegasus (full),structure,3,0.4221
+dataset,cmv,Pegasus (full),style,0,1.0
+dataset,cmv,Pegasus (full),style,1,0.5418
+dataset,cmv,Pegasus (full),style,2,0.3926
+dataset,cmv,Pegasus (full),style,3,0.3411
+dataset,cmv,Pegasus (slight),lexical,0,1.0
+dataset,cmv,Pegasus (slight),lexical,1,0.9041
+dataset,cmv,Pegasus (slight),lexical,2,0.8266
+dataset,cmv,Pegasus (slight),lexical,3,0.7624
+dataset,cmv,Pegasus (slight),semantic,0,1.0
+dataset,cmv,Pegasus (slight),semantic,1,0.9241
+dataset,cmv,Pegasus (slight),semantic,2,0.8617
+dataset,cmv,Pegasus (slight),semantic,3,0.8119
+dataset,cmv,Pegasus (slight),structure,0,1.0
+dataset,cmv,Pegasus (slight),structure,1,0.8992
+dataset,cmv,Pegasus (slight),structure,2,0.8173
+dataset,cmv,Pegasus (slight),structure,3,0.749
+dataset,cmv,Pegasus (slight),style,0,1.0
+dataset,cmv,Pegasus (slight),style,1,0.8814
+dataset,cmv,Pegasus (slight),style,2,0.8053
+dataset,cmv,Pegasus (slight),style,3,0.7274
+dataset,eli5,All,lexical,0,1.0
+dataset,eli5,All,lexical,1,0.4584
+dataset,eli5,All,lexical,2,0.3838
+dataset,eli5,All,lexical,3,0.3398
+dataset,eli5,All,semantic,0,1.0
+dataset,eli5,All,semantic,1,0.6145
+dataset,eli5,All,semantic,2,0.557
+dataset,eli5,All,semantic,3,0.5236
+dataset,eli5,All,structure,0,1.0
+dataset,eli5,All,structure,1,0.4955
+dataset,eli5,All,structure,2,0.4195
+dataset,eli5,All,structure,3,0.3652
+dataset,eli5,All,style,0,1.0
+dataset,eli5,All,style,1,0.5393
+dataset,eli5,All,style,2,0.439
+dataset,eli5,All,style,3,0.3716
+dataset,eli5,ChatGPT,lexical,0,1.0
+dataset,eli5,ChatGPT,lexical,1,0.3249
+dataset,eli5,ChatGPT,lexical,2,0.2955
+dataset,eli5,ChatGPT,lexical,3,0.2616
+dataset,eli5,ChatGPT,semantic,0,1.0
+dataset,eli5,ChatGPT,semantic,1,0.6419
+dataset,eli5,ChatGPT,semantic,2,0.6084
+dataset,eli5,ChatGPT,semantic,3,0.5889
+dataset,eli5,ChatGPT,structure,0,1.0
+dataset,eli5,ChatGPT,structure,1,0.4135
+dataset,eli5,ChatGPT,structure,2,0.3687
+dataset,eli5,ChatGPT,structure,3,0.3373
+dataset,eli5,ChatGPT,style,0,1.0
+dataset,eli5,ChatGPT,style,1,0.5143
+dataset,eli5,ChatGPT,style,2,0.4761
+dataset,eli5,ChatGPT,style,3,0.4478
+dataset,eli5,Dipper,lexical,0,1.0
+dataset,eli5,Dipper,lexical,1,0.3077
+dataset,eli5,Dipper,lexical,2,0.2234
+dataset,eli5,Dipper,lexical,3,0.1748
+dataset,eli5,Dipper,semantic,0,1.0
+dataset,eli5,Dipper,semantic,1,0.5666
+dataset,eli5,Dipper,semantic,2,0.4892
+dataset,eli5,Dipper,semantic,3,0.4358
+dataset,eli5,Dipper,structure,0,1.0
+dataset,eli5,Dipper,structure,1,0.3243
+dataset,eli5,Dipper,structure,2,0.2893
+dataset,eli5,Dipper,structure,3,0.2358
+dataset,eli5,Dipper,style,0,1.0
+dataset,eli5,Dipper,style,1,0.5587
+dataset,eli5,Dipper,style,2,0.4726
+dataset,eli5,Dipper,style,3,0.4104
+dataset,eli5,Dipper (high),lexical,0,1.0
+dataset,eli5,Dipper (high),lexical,1,0.0394
+dataset,eli5,Dipper (high),lexical,2,0.0107
+dataset,eli5,Dipper (high),lexical,3,-0.0091
+dataset,eli5,Dipper (high),semantic,0,1.0
+dataset,eli5,Dipper (high),semantic,1,0.0633
+dataset,eli5,Dipper (high),semantic,2,0.01
+dataset,eli5,Dipper (high),semantic,3,-0.0113
+dataset,eli5,Dipper (high),structure,0,1.0
+dataset,eli5,Dipper (high),structure,1,0.1393
+dataset,eli5,Dipper (high),structure,2,0.0513
+dataset,eli5,Dipper (high),structure,3,-0.0292
+dataset,eli5,Dipper (high),style,0,1.0
+dataset,eli5,Dipper (high),style,1,0.0286
+dataset,eli5,Dipper (high),style,2,-0.138
+dataset,eli5,Dipper (high),style,3,-0.3034
+dataset,eli5,Dipper (low),lexical,0,1.0
+dataset,eli5,Dipper (low),lexical,1,0.6169
+dataset,eli5,Dipper (low),lexical,2,0.506
+dataset,eli5,Dipper (low),lexical,3,0.4452
+dataset,eli5,Dipper (low),semantic,0,1.0
+dataset,eli5,Dipper (low),semantic,1,0.7492
+dataset,eli5,Dipper (low),semantic,2,0.6869
+dataset,eli5,Dipper (low),semantic,3,0.6509
+dataset,eli5,Dipper (low),structure,0,1.0
+dataset,eli5,Dipper (low),structure,1,0.6347
+dataset,eli5,Dipper (low),structure,2,0.5439
+dataset,eli5,Dipper (low),structure,3,0.4859
+dataset,eli5,Dipper (low),style,0,1.0
+dataset,eli5,Dipper (low),style,1,0.7378
+dataset,eli5,Dipper (low),style,2,0.6623
+dataset,eli5,Dipper (low),style,3,0.6171
+dataset,eli5,PaLM2,lexical,0,1.0
+dataset,eli5,PaLM2,lexical,1,0.442
+dataset,eli5,PaLM2,lexical,2,0.3616
+dataset,eli5,PaLM2,lexical,3,0.3281
+dataset,eli5,PaLM2,semantic,0,1.0
+dataset,eli5,PaLM2,semantic,1,0.6691
+dataset,eli5,PaLM2,semantic,2,0.6186
+dataset,eli5,PaLM2,semantic,3,0.5961
+dataset,eli5,PaLM2,structure,0,1.0
+dataset,eli5,PaLM2,structure,1,0.5018
+dataset,eli5,PaLM2,structure,2,0.4144
+dataset,eli5,PaLM2,structure,3,0.3773
+dataset,eli5,PaLM2,style,0,1.0
+dataset,eli5,PaLM2,style,1,0.5826
+dataset,eli5,PaLM2,style,2,0.5222
+dataset,eli5,PaLM2,style,3,0.4934
+dataset,eli5,Pegasus (full),lexical,0,1.0
+dataset,eli5,Pegasus (full),lexical,1,0.5823
+dataset,eli5,Pegasus (full),lexical,2,0.4751
+dataset,eli5,Pegasus (full),lexical,3,0.4297
+dataset,eli5,Pegasus (full),semantic,0,1.0
+dataset,eli5,Pegasus (full),semantic,1,0.692
+dataset,eli5,Pegasus (full),semantic,2,0.624
+dataset,eli5,Pegasus (full),semantic,3,0.5901
+dataset,eli5,Pegasus (full),structure,0,1.0
+dataset,eli5,Pegasus (full),structure,1,0.5643
+dataset,eli5,Pegasus (full),structure,2,0.4643
+dataset,eli5,Pegasus (full),structure,3,0.4105
+dataset,eli5,Pegasus (full),style,0,1.0
+dataset,eli5,Pegasus (full),style,1,0.4953
+dataset,eli5,Pegasus (full),style,2,0.3031
+dataset,eli5,Pegasus (full),style,3,0.2388
+dataset,eli5,Pegasus (slight),lexical,0,1.0
+dataset,eli5,Pegasus (slight),lexical,1,0.8932
+dataset,eli5,Pegasus (slight),lexical,2,0.8121
+dataset,eli5,Pegasus (slight),lexical,3,0.747
+dataset,eli5,Pegasus (slight),semantic,0,1.0
+dataset,eli5,Pegasus (slight),semantic,1,0.9201
+dataset,eli5,Pegasus (slight),semantic,2,0.8634
+dataset,eli5,Pegasus (slight),semantic,3,0.8165
+dataset,eli5,Pegasus (slight),structure,0,1.0
+dataset,eli5,Pegasus (slight),structure,1,0.8902
+dataset,eli5,Pegasus (slight),structure,2,0.8036
+dataset,eli5,Pegasus (slight),structure,3,0.7393
+dataset,eli5,Pegasus (slight),style,0,1.0
+dataset,eli5,Pegasus (slight),style,1,0.8575
+dataset,eli5,Pegasus (slight),style,2,0.7758
+dataset,eli5,Pegasus (slight),style,3,0.6997
+dataset,sci_gen,All,lexical,0,1.0
+dataset,sci_gen,All,lexical,1,0.5091
+dataset,sci_gen,All,lexical,2,0.4317
+dataset,sci_gen,All,lexical,3,0.385
+dataset,sci_gen,All,semantic,0,1.0
+dataset,sci_gen,All,semantic,1,0.6187
+dataset,sci_gen,All,semantic,2,0.5609
+dataset,sci_gen,All,semantic,3,0.5257
+dataset,sci_gen,All,structure,0,1.0
+dataset,sci_gen,All,structure,1,0.5015
+dataset,sci_gen,All,structure,2,0.4161
+dataset,sci_gen,All,structure,3,0.3546
+dataset,sci_gen,All,style,0,1.0
+dataset,sci_gen,All,style,1,0.4265
+dataset,sci_gen,All,style,2,0.3055
+dataset,sci_gen,All,style,3,0.207
+dataset,sci_gen,ChatGPT,lexical,0,1.0
+dataset,sci_gen,ChatGPT,lexical,1,0.4615
+dataset,sci_gen,ChatGPT,lexical,2,0.418
+dataset,sci_gen,ChatGPT,lexical,3,0.3801
+dataset,sci_gen,ChatGPT,semantic,0,1.0
+dataset,sci_gen,ChatGPT,semantic,1,0.7317
+dataset,sci_gen,ChatGPT,semantic,2,0.7025
+dataset,sci_gen,ChatGPT,semantic,3,0.6812
+dataset,sci_gen,ChatGPT,structure,0,1.0
+dataset,sci_gen,ChatGPT,structure,1,0.4818
+dataset,sci_gen,ChatGPT,structure,2,0.421
+dataset,sci_gen,ChatGPT,structure,3,0.3856
+dataset,sci_gen,ChatGPT,style,0,1.0
+dataset,sci_gen,ChatGPT,style,1,0.5739
+dataset,sci_gen,ChatGPT,style,2,0.5416
+dataset,sci_gen,ChatGPT,style,3,0.5186
+dataset,sci_gen,Dipper,lexical,0,1.0
+dataset,sci_gen,Dipper,lexical,1,0.3113
+dataset,sci_gen,Dipper,lexical,2,0.2103
+dataset,sci_gen,Dipper,lexical,3,0.1572
+dataset,sci_gen,Dipper,semantic,0,1.0
+dataset,sci_gen,Dipper,semantic,1,0.5698
+dataset,sci_gen,Dipper,semantic,2,0.4736
+dataset,sci_gen,Dipper,semantic,3,0.4101
+dataset,sci_gen,Dipper,structure,0,1.0
+dataset,sci_gen,Dipper,structure,1,0.2969
+dataset,sci_gen,Dipper,structure,2,0.2383
+dataset,sci_gen,Dipper,structure,3,0.1824
+dataset,sci_gen,Dipper,style,0,1.0
+dataset,sci_gen,Dipper,style,1,0.4446
+dataset,sci_gen,Dipper,style,2,0.3167
+dataset,sci_gen,Dipper,style,3,0.2275
+dataset,sci_gen,Dipper (high),lexical,0,1.0
+dataset,sci_gen,Dipper (high),lexical,1,0.0012
+dataset,sci_gen,Dipper (high),lexical,2,-0.0253
+dataset,sci_gen,Dipper (high),lexical,3,-0.0435
+dataset,sci_gen,Dipper (high),semantic,0,1.0
+dataset,sci_gen,Dipper (high),semantic,1,-0.0794
+dataset,sci_gen,Dipper (high),semantic,2,-0.1038
+dataset,sci_gen,Dipper (high),semantic,3,-0.117
+dataset,sci_gen,Dipper (high),structure,0,1.0
+dataset,sci_gen,Dipper (high),structure,1,0.0137
+dataset,sci_gen,Dipper (high),structure,2,-0.0891
+dataset,sci_gen,Dipper (high),structure,3,-0.185
+dataset,sci_gen,Dipper (high),style,0,1.0
+dataset,sci_gen,Dipper (high),style,1,-0.6622
+dataset,sci_gen,Dipper (high),style,2,-0.9647
+dataset,sci_gen,Dipper (high),style,3,-1.2322
+dataset,sci_gen,Dipper (low),lexical,0,1.0
+dataset,sci_gen,Dipper (low),lexical,1,0.6814
+dataset,sci_gen,Dipper (low),lexical,2,0.58
+dataset,sci_gen,Dipper (low),lexical,3,0.5197
+dataset,sci_gen,Dipper (low),semantic,0,1.0
+dataset,sci_gen,Dipper (low),semantic,1,0.7899
+dataset,sci_gen,Dipper (low),semantic,2,0.7291
+dataset,sci_gen,Dipper (low),semantic,3,0.6947
+dataset,sci_gen,Dipper (low),structure,0,1.0
+dataset,sci_gen,Dipper (low),structure,1,0.68
+dataset,sci_gen,Dipper (low),structure,2,0.5911
+dataset,sci_gen,Dipper (low),structure,3,0.5282
+dataset,sci_gen,Dipper (low),style,0,1.0
+dataset,sci_gen,Dipper (low),style,1,0.692
+dataset,sci_gen,Dipper (low),style,2,0.6019
+dataset,sci_gen,Dipper (low),style,3,0.5112
+dataset,sci_gen,PaLM2,lexical,0,1.0
+dataset,sci_gen,PaLM2,lexical,1,0.6894
+dataset,sci_gen,PaLM2,lexical,2,0.6206
+dataset,sci_gen,PaLM2,lexical,3,0.5882
+dataset,sci_gen,PaLM2,semantic,0,1.0
+dataset,sci_gen,PaLM2,semantic,1,0.8181
+dataset,sci_gen,PaLM2,semantic,2,0.7795
+dataset,sci_gen,PaLM2,semantic,3,0.7638
+dataset,sci_gen,PaLM2,structure,0,1.0
+dataset,sci_gen,PaLM2,structure,1,0.7017
+dataset,sci_gen,PaLM2,structure,2,0.6539
+dataset,sci_gen,PaLM2,structure,3,0.6187
+dataset,sci_gen,PaLM2,style,0,1.0
+dataset,sci_gen,PaLM2,style,1,0.7158
+dataset,sci_gen,PaLM2,style,2,0.6617
+dataset,sci_gen,PaLM2,style,3,0.6398
+dataset,sci_gen,Pegasus (full),lexical,0,1.0
+dataset,sci_gen,Pegasus (full),lexical,1,0.5862
+dataset,sci_gen,Pegasus (full),lexical,2,0.4678
+dataset,sci_gen,Pegasus (full),lexical,3,0.4153
+dataset,sci_gen,Pegasus (full),semantic,0,1.0
+dataset,sci_gen,Pegasus (full),semantic,1,0.6596
+dataset,sci_gen,Pegasus (full),semantic,2,0.5764
+dataset,sci_gen,Pegasus (full),semantic,3,0.539
+dataset,sci_gen,Pegasus (full),structure,0,1.0
+dataset,sci_gen,Pegasus (full),structure,1,0.5318
+dataset,sci_gen,Pegasus (full),structure,2,0.4017
+dataset,sci_gen,Pegasus (full),structure,3,0.3438
+dataset,sci_gen,Pegasus (full),style,0,1.0
+dataset,sci_gen,Pegasus (full),style,1,0.4654
+dataset,sci_gen,Pegasus (full),style,2,0.3416
+dataset,sci_gen,Pegasus (full),style,3,0.2678
+dataset,sci_gen,Pegasus (slight),lexical,0,1.0
+dataset,sci_gen,Pegasus (slight),lexical,1,0.9042
+dataset,sci_gen,Pegasus (slight),lexical,2,0.8265
+dataset,sci_gen,Pegasus (slight),lexical,3,0.7603
+dataset,sci_gen,Pegasus (slight),semantic,0,1.0
+dataset,sci_gen,Pegasus (slight),semantic,1,0.9245
+dataset,sci_gen,Pegasus (slight),semantic,2,0.861
+dataset,sci_gen,Pegasus (slight),semantic,3,0.8082
+dataset,sci_gen,Pegasus (slight),structure,0,1.0
+dataset,sci_gen,Pegasus (slight),structure,1,0.8903
+dataset,sci_gen,Pegasus (slight),structure,2,0.7988
+dataset,sci_gen,Pegasus (slight),structure,3,0.7239
+dataset,sci_gen,Pegasus (slight),style,0,1.0
+dataset,sci_gen,Pegasus (slight),style,1,0.8753
+dataset,sci_gen,Pegasus (slight),style,2,0.7883
+dataset,sci_gen,Pegasus (slight),style,3,0.6974
+dataset,tldr,All,lexical,0,1.0
+dataset,tldr,All,lexical,1,0.4913
+dataset,tldr,All,lexical,2,0.4224
+dataset,tldr,All,lexical,3,0.377
+dataset,tldr,All,semantic,0,1.0
+dataset,tldr,All,semantic,1,0.6468
+dataset,tldr,All,semantic,2,0.5974
+dataset,tldr,All,semantic,3,0.5644
+dataset,tldr,All,structure,0,1.0
+dataset,tldr,All,structure,1,0.5075
+dataset,tldr,All,structure,2,0.4397
+dataset,tldr,All,structure,3,0.3778
+dataset,tldr,All,style,0,1.0
+dataset,tldr,All,style,1,0.4699
+dataset,tldr,All,style,2,0.3581
+dataset,tldr,All,style,3,0.2745
+dataset,tldr,ChatGPT,lexical,0,1.0
+dataset,tldr,ChatGPT,lexical,1,0.405
+dataset,tldr,ChatGPT,lexical,2,0.3898
+dataset,tldr,ChatGPT,lexical,3,0.3418
+dataset,tldr,ChatGPT,semantic,0,1.0
+dataset,tldr,ChatGPT,semantic,1,0.7566
+dataset,tldr,ChatGPT,semantic,2,0.7374
+dataset,tldr,ChatGPT,semantic,3,0.7133
+dataset,tldr,ChatGPT,structure,0,1.0
+dataset,tldr,ChatGPT,structure,1,0.4729
+dataset,tldr,ChatGPT,structure,2,0.434
+dataset,tldr,ChatGPT,structure,3,0.3957
+dataset,tldr,ChatGPT,style,0,1.0
+dataset,tldr,ChatGPT,style,1,0.5552
+dataset,tldr,ChatGPT,style,2,0.5302
+dataset,tldr,ChatGPT,style,3,0.4973
+dataset,tldr,Dipper,lexical,0,1.0
+dataset,tldr,Dipper,lexical,1,0.2969
+dataset,tldr,Dipper,lexical,2,0.2158
+dataset,tldr,Dipper,lexical,3,0.1703
+dataset,tldr,Dipper,semantic,0,1.0
+dataset,tldr,Dipper,semantic,1,0.5878
+dataset,tldr,Dipper,semantic,2,0.5093
+dataset,tldr,Dipper,semantic,3,0.4558
+dataset,tldr,Dipper,structure,0,1.0
+dataset,tldr,Dipper,structure,1,0.2986
+dataset,tldr,Dipper,structure,2,0.27
+dataset,tldr,Dipper,structure,3,0.2068
+dataset,tldr,Dipper,style,0,1.0
+dataset,tldr,Dipper,style,1,0.4333
+dataset,tldr,Dipper,style,2,0.3372
+dataset,tldr,Dipper,style,3,0.271
+dataset,tldr,Dipper (high),lexical,0,1.0
+dataset,tldr,Dipper (high),lexical,1,0.0142
+dataset,tldr,Dipper (high),lexical,2,-0.0067
+dataset,tldr,Dipper (high),lexical,3,-0.0215
+dataset,tldr,Dipper (high),semantic,0,1.0
+dataset,tldr,Dipper (high),semantic,1,-0.0367
+dataset,tldr,Dipper (high),semantic,2,-0.0553
+dataset,tldr,Dipper (high),semantic,3,-0.0652
+dataset,tldr,Dipper (high),structure,0,1.0
+dataset,tldr,Dipper (high),structure,1,0.0829
+dataset,tldr,Dipper (high),structure,2,0.0004
+dataset,tldr,Dipper (high),structure,3,-0.0766
+dataset,tldr,Dipper (high),style,0,1.0
+dataset,tldr,Dipper (high),style,1,-0.401
+dataset,tldr,Dipper (high),style,2,-0.6772
+dataset,tldr,Dipper (high),style,3,-0.9267
+dataset,tldr,Dipper (low),lexical,0,1.0
+dataset,tldr,Dipper (low),lexical,1,0.6069
+dataset,tldr,Dipper (low),lexical,2,0.5069
+dataset,tldr,Dipper (low),lexical,3,0.449
+dataset,tldr,Dipper (low),semantic,0,1.0
+dataset,tldr,Dipper (low),semantic,1,0.7868
+dataset,tldr,Dipper (low),semantic,2,0.7279
+dataset,tldr,Dipper (low),semantic,3,0.6935
+dataset,tldr,Dipper (low),structure,0,1.0
+dataset,tldr,Dipper (low),structure,1,0.611
+dataset,tldr,Dipper (low),structure,2,0.5473
+dataset,tldr,Dipper (low),structure,3,0.4762
+dataset,tldr,Dipper (low),style,0,1.0
+dataset,tldr,Dipper (low),style,1,0.6836
+dataset,tldr,Dipper (low),style,2,0.6131
+dataset,tldr,Dipper (low),style,3,0.5715
+dataset,tldr,PaLM2,lexical,0,1.0
+dataset,tldr,PaLM2,lexical,1,0.6211
+dataset,tldr,PaLM2,lexical,2,0.5431
+dataset,tldr,PaLM2,lexical,3,0.5015
+dataset,tldr,PaLM2,semantic,0,1.0
+dataset,tldr,PaLM2,semantic,1,0.8183
+dataset,tldr,PaLM2,semantic,2,0.7788
+dataset,tldr,PaLM2,semantic,3,0.7582
+dataset,tldr,PaLM2,structure,0,1.0
+dataset,tldr,PaLM2,structure,1,0.6539
+dataset,tldr,PaLM2,structure,2,0.5843
+dataset,tldr,PaLM2,structure,3,0.5368
+dataset,tldr,PaLM2,style,0,1.0
+dataset,tldr,PaLM2,style,1,0.6719
+dataset,tldr,PaLM2,style,2,0.6154
+dataset,tldr,PaLM2,style,3,0.5899
+dataset,tldr,Pegasus (full),lexical,0,1.0
+dataset,tldr,Pegasus (full),lexical,1,0.6056
+dataset,tldr,Pegasus (full),lexical,2,0.5014
+dataset,tldr,Pegasus (full),lexical,3,0.4553
+dataset,tldr,Pegasus (full),semantic,0,1.0
+dataset,tldr,Pegasus (full),semantic,1,0.7005
+dataset,tldr,Pegasus (full),semantic,2,0.631
+dataset,tldr,Pegasus (full),semantic,3,0.5917
+dataset,tldr,Pegasus (full),structure,0,1.0
+dataset,tldr,Pegasus (full),structure,1,0.5596
+dataset,tldr,Pegasus (full),structure,2,0.4595
+dataset,tldr,Pegasus (full),structure,3,0.3966
+dataset,tldr,Pegasus (full),style,0,1.0
+dataset,tldr,Pegasus (full),style,1,0.5122
+dataset,tldr,Pegasus (full),style,2,0.359
+dataset,tldr,Pegasus (full),style,3,0.2619
+dataset,tldr,Pegasus (slight),lexical,0,1.0
+dataset,tldr,Pegasus (slight),lexical,1,0.8921
+dataset,tldr,Pegasus (slight),lexical,2,0.8098
+dataset,tldr,Pegasus (slight),lexical,3,0.746
+dataset,tldr,Pegasus (slight),semantic,0,1.0
+dataset,tldr,Pegasus (slight),semantic,1,0.9212
+dataset,tldr,Pegasus (slight),semantic,2,0.86
+dataset,tldr,Pegasus (slight),semantic,3,0.8118
+dataset,tldr,Pegasus (slight),structure,0,1.0
+dataset,tldr,Pegasus (slight),structure,1,0.8765
+dataset,tldr,Pegasus (slight),structure,2,0.7854
+dataset,tldr,Pegasus (slight),structure,3,0.7127
+dataset,tldr,Pegasus (slight),style,0,1.0
+dataset,tldr,Pegasus (slight),style,1,0.8405
+dataset,tldr,Pegasus (slight),style,2,0.7381
+dataset,tldr,Pegasus (slight),style,3,0.6674
+dataset,wp,All,lexical,0,1.0
+dataset,wp,All,lexical,1,0.4908
+dataset,wp,All,lexical,2,0.4123
+dataset,wp,All,lexical,3,0.3625
+dataset,wp,All,semantic,0,1.0
+dataset,wp,All,semantic,1,0.6338
+dataset,wp,All,semantic,2,0.5668
+dataset,wp,All,semantic,3,0.5263
+dataset,wp,All,structure,0,1.0
+dataset,wp,All,structure,1,0.5272
+dataset,wp,All,structure,2,0.4509
+dataset,wp,All,structure,3,0.3882
+dataset,wp,All,style,0,1.0
+dataset,wp,All,style,1,0.5416
+dataset,wp,All,style,2,0.4084
+dataset,wp,All,style,3,0.3221
+dataset,wp,ChatGPT,lexical,0,1.0
+dataset,wp,ChatGPT,lexical,1,0.3674
+dataset,wp,ChatGPT,lexical,2,0.3262
+dataset,wp,ChatGPT,lexical,3,0.2837
+dataset,wp,ChatGPT,semantic,0,1.0
+dataset,wp,ChatGPT,semantic,1,0.6555
+dataset,wp,ChatGPT,semantic,2,0.6172
+dataset,wp,ChatGPT,semantic,3,0.5861
+dataset,wp,ChatGPT,structure,0,1.0
+dataset,wp,ChatGPT,structure,1,0.4506
+dataset,wp,ChatGPT,structure,2,0.3937
+dataset,wp,ChatGPT,structure,3,0.3598
+dataset,wp,ChatGPT,style,0,1.0
+dataset,wp,ChatGPT,style,1,0.5811
+dataset,wp,ChatGPT,style,2,0.5354
+dataset,wp,ChatGPT,style,3,0.5002
+dataset,wp,Dipper,lexical,0,1.0
+dataset,wp,Dipper,lexical,1,0.3377
+dataset,wp,Dipper,lexical,2,0.248
+dataset,wp,Dipper,lexical,3,0.193
+dataset,wp,Dipper,semantic,0,1.0
+dataset,wp,Dipper,semantic,1,0.5746
+dataset,wp,Dipper,semantic,2,0.4882
+dataset,wp,Dipper,semantic,3,0.4275
+dataset,wp,Dipper,structure,0,1.0
+dataset,wp,Dipper,structure,1,0.3637
+dataset,wp,Dipper,structure,2,0.3004
+dataset,wp,Dipper,structure,3,0.2374
+dataset,wp,Dipper,style,0,1.0
+dataset,wp,Dipper,style,1,0.6656
+dataset,wp,Dipper,style,2,0.5975
+dataset,wp,Dipper,style,3,0.5485
+dataset,wp,Dipper (high),lexical,0,1.0
+dataset,wp,Dipper (high),lexical,1,0.0849
+dataset,wp,Dipper (high),lexical,2,0.0329
+dataset,wp,Dipper (high),lexical,3,-0.0019
+dataset,wp,Dipper (high),semantic,0,1.0
+dataset,wp,Dipper (high),semantic,1,0.1467
+dataset,wp,Dipper (high),semantic,2,0.0689
+dataset,wp,Dipper (high),semantic,3,0.0329
+dataset,wp,Dipper (high),structure,0,1.0
+dataset,wp,Dipper (high),structure,1,0.1828
+dataset,wp,Dipper (high),structure,2,0.1026
+dataset,wp,Dipper (high),structure,3,0.0099
+dataset,wp,Dipper (high),style,0,1.0
+dataset,wp,Dipper (high),style,1,0.3391
+dataset,wp,Dipper (high),style,2,0.204
+dataset,wp,Dipper (high),style,3,0.0586
+dataset,wp,Dipper (low),lexical,0,1.0
+dataset,wp,Dipper (low),lexical,1,0.6452
+dataset,wp,Dipper (low),lexical,2,0.5422
+dataset,wp,Dipper (low),lexical,3,0.4764
+dataset,wp,Dipper (low),semantic,0,1.0
+dataset,wp,Dipper (low),semantic,1,0.7815
+dataset,wp,Dipper (low),semantic,2,0.7175
+dataset,wp,Dipper (low),semantic,3,0.6757
+dataset,wp,Dipper (low),structure,0,1.0
+dataset,wp,Dipper (low),structure,1,0.6756
+dataset,wp,Dipper (low),structure,2,0.5771
+dataset,wp,Dipper (low),structure,3,0.5059
+dataset,wp,Dipper (low),style,0,1.0
+dataset,wp,Dipper (low),style,1,0.7933
+dataset,wp,Dipper (low),style,2,0.7516
+dataset,wp,Dipper (low),style,3,0.705
+dataset,wp,PaLM2,lexical,0,1.0
+dataset,wp,PaLM2,lexical,1,0.5261
+dataset,wp,PaLM2,lexical,2,0.4418
+dataset,wp,PaLM2,lexical,3,0.403
+dataset,wp,PaLM2,semantic,0,1.0
+dataset,wp,PaLM2,semantic,1,0.7018
+dataset,wp,PaLM2,semantic,2,0.6424
+dataset,wp,PaLM2,semantic,3,0.6172
+dataset,wp,PaLM2,structure,0,1.0
+dataset,wp,PaLM2,structure,1,0.5614
+dataset,wp,PaLM2,structure,2,0.4883
+dataset,wp,PaLM2,structure,3,0.4344
+dataset,wp,PaLM2,style,0,1.0
+dataset,wp,PaLM2,style,1,0.6927
+dataset,wp,PaLM2,style,2,0.6416
+dataset,wp,PaLM2,style,3,0.6178
+dataset,wp,Pegasus (full),lexical,0,1.0
+dataset,wp,Pegasus (full),lexical,1,0.5809
+dataset,wp,Pegasus (full),lexical,2,0.4795
+dataset,wp,Pegasus (full),lexical,3,0.4348
+dataset,wp,Pegasus (full),semantic,0,1.0
+dataset,wp,Pegasus (full),semantic,1,0.6751
+dataset,wp,Pegasus (full),semantic,2,0.5928
+dataset,wp,Pegasus (full),semantic,3,0.5616
+dataset,wp,Pegasus (full),structure,0,1.0
+dataset,wp,Pegasus (full),structure,1,0.5689
+dataset,wp,Pegasus (full),structure,2,0.4854
+dataset,wp,Pegasus (full),structure,3,0.4251
+dataset,wp,Pegasus (full),style,0,1.0
+dataset,wp,Pegasus (full),style,1,0.0159
+dataset,wp,Pegasus (full),style,2,-0.3891
+dataset,wp,Pegasus (full),style,3,-0.5419
+dataset,wp,Pegasus (slight),lexical,0,1.0
+dataset,wp,Pegasus (slight),lexical,1,0.9005
+dataset,wp,Pegasus (slight),lexical,2,0.8218
+dataset,wp,Pegasus (slight),lexical,3,0.758
+dataset,wp,Pegasus (slight),semantic,0,1.0
+dataset,wp,Pegasus (slight),semantic,1,0.9213
+dataset,wp,Pegasus (slight),semantic,2,0.8627
+dataset,wp,Pegasus (slight),semantic,3,0.8097
+dataset,wp,Pegasus (slight),structure,0,1.0
+dataset,wp,Pegasus (slight),structure,1,0.8976
+dataset,wp,Pegasus (slight),structure,2,0.8207
+dataset,wp,Pegasus (slight),structure,3,0.7612
+dataset,wp,Pegasus (slight),style,0,1.0
+dataset,wp,Pegasus (slight),style,1,0.7472
+dataset,wp,Pegasus (slight),style,2,0.5867
+dataset,wp,Pegasus (slight),style,3,0.4544
+dataset,xsum,All,lexical,0,1.0
+dataset,xsum,All,lexical,1,0.4951
+dataset,xsum,All,lexical,2,0.4224
+dataset,xsum,All,lexical,3,0.376
+dataset,xsum,All,semantic,0,1.0
+dataset,xsum,All,semantic,1,0.6531
+dataset,xsum,All,semantic,2,0.598
+dataset,xsum,All,semantic,3,0.5641
+dataset,xsum,All,structure,0,1.0
+dataset,xsum,All,structure,1,0.5071
+dataset,xsum,All,structure,2,0.4361
+dataset,xsum,All,structure,3,0.379
+dataset,xsum,All,style,0,1.0
+dataset,xsum,All,style,1,0.499
+dataset,xsum,All,style,2,0.3988
+dataset,xsum,All,style,3,0.3189
+dataset,xsum,ChatGPT,lexical,0,1.0
+dataset,xsum,ChatGPT,lexical,1,0.4052
+dataset,xsum,ChatGPT,lexical,2,0.3738
+dataset,xsum,ChatGPT,lexical,3,0.3371
+dataset,xsum,ChatGPT,semantic,0,1.0
+dataset,xsum,ChatGPT,semantic,1,0.7474
+dataset,xsum,ChatGPT,semantic,2,0.7212
+dataset,xsum,ChatGPT,semantic,3,0.7008
+dataset,xsum,ChatGPT,structure,0,1.0
+dataset,xsum,ChatGPT,structure,1,0.4716
+dataset,xsum,ChatGPT,structure,2,0.4302
+dataset,xsum,ChatGPT,structure,3,0.3971
+dataset,xsum,ChatGPT,style,0,1.0
+dataset,xsum,ChatGPT,style,1,0.5634
+dataset,xsum,ChatGPT,style,2,0.5346
+dataset,xsum,ChatGPT,style,3,0.5121
+dataset,xsum,Dipper,lexical,0,1.0
+dataset,xsum,Dipper,lexical,1,0.3127
+dataset,xsum,Dipper,lexical,2,0.2301
+dataset,xsum,Dipper,lexical,3,0.1774
+dataset,xsum,Dipper,semantic,0,1.0
+dataset,xsum,Dipper,semantic,1,0.5961
+dataset,xsum,Dipper,semantic,2,0.5112
+dataset,xsum,Dipper,semantic,3,0.4534
+dataset,xsum,Dipper,structure,0,1.0
+dataset,xsum,Dipper,structure,1,0.2889
+dataset,xsum,Dipper,structure,2,0.2607
+dataset,xsum,Dipper,structure,3,0.2063
+dataset,xsum,Dipper,style,0,1.0
+dataset,xsum,Dipper,style,1,0.5071
+dataset,xsum,Dipper,style,2,0.417
+dataset,xsum,Dipper,style,3,0.3456
+dataset,xsum,Dipper (high),lexical,0,1.0
+dataset,xsum,Dipper (high),lexical,1,0.0258
+dataset,xsum,Dipper (high),lexical,2,0.0032
+dataset,xsum,Dipper (high),lexical,3,-0.0165
+dataset,xsum,Dipper (high),semantic,0,1.0
+dataset,xsum,Dipper (high),semantic,1,0.0223
+dataset,xsum,Dipper (high),semantic,2,-0.008
+dataset,xsum,Dipper (high),semantic,3,-0.022
+dataset,xsum,Dipper (high),structure,0,1.0
+dataset,xsum,Dipper (high),structure,1,0.098
+dataset,xsum,Dipper (high),structure,2,0.0176
+dataset,xsum,Dipper (high),structure,3,-0.0718
+dataset,xsum,Dipper (high),style,0,1.0
+dataset,xsum,Dipper (high),style,1,-0.3019
+dataset,xsum,Dipper (high),style,2,-0.4914
+dataset,xsum,Dipper (high),style,3,-0.6989
+dataset,xsum,Dipper (low),lexical,0,1.0
+dataset,xsum,Dipper (low),lexical,1,0.6066
+dataset,xsum,Dipper (low),lexical,2,0.4959
+dataset,xsum,Dipper (low),lexical,3,0.4332
+dataset,xsum,Dipper (low),semantic,0,1.0
+dataset,xsum,Dipper (low),semantic,1,0.7815
+dataset,xsum,Dipper (low),semantic,2,0.7142
+dataset,xsum,Dipper (low),semantic,3,0.6743
+dataset,xsum,Dipper (low),structure,0,1.0
+dataset,xsum,Dipper (low),structure,1,0.5856
+dataset,xsum,Dipper (low),structure,2,0.4937
+dataset,xsum,Dipper (low),structure,3,0.4234
+dataset,xsum,Dipper (low),style,0,1.0
+dataset,xsum,Dipper (low),style,1,0.7172
+dataset,xsum,Dipper (low),style,2,0.6423
+dataset,xsum,Dipper (low),style,3,0.5975
+dataset,xsum,PaLM2,lexical,0,1.0
+dataset,xsum,PaLM2,lexical,1,0.6729
+dataset,xsum,PaLM2,lexical,2,0.5998
+dataset,xsum,PaLM2,lexical,3,0.5582
+dataset,xsum,PaLM2,semantic,0,1.0
+dataset,xsum,PaLM2,semantic,1,0.8398
+dataset,xsum,PaLM2,semantic,2,0.8058
+dataset,xsum,PaLM2,semantic,3,0.7857
+dataset,xsum,PaLM2,structure,0,1.0
+dataset,xsum,PaLM2,structure,1,0.7122
+dataset,xsum,PaLM2,structure,2,0.646
+dataset,xsum,PaLM2,structure,3,0.6083
+dataset,xsum,PaLM2,style,0,1.0
+dataset,xsum,PaLM2,style,1,0.7312
+dataset,xsum,PaLM2,style,2,0.6894
+dataset,xsum,PaLM2,style,3,0.6647
+dataset,xsum,Pegasus (full),lexical,0,1.0
+dataset,xsum,Pegasus (full),lexical,1,0.5839
+dataset,xsum,Pegasus (full),lexical,2,0.4779
+dataset,xsum,Pegasus (full),lexical,3,0.4307
+dataset,xsum,Pegasus (full),semantic,0,1.0
+dataset,xsum,Pegasus (full),semantic,1,0.6927
+dataset,xsum,Pegasus (full),semantic,2,0.6111
+dataset,xsum,Pegasus (full),semantic,3,0.5752
+dataset,xsum,Pegasus (full),structure,0,1.0
+dataset,xsum,Pegasus (full),structure,1,0.5561
+dataset,xsum,Pegasus (full),structure,2,0.4513
+dataset,xsum,Pegasus (full),structure,3,0.4058
+dataset,xsum,Pegasus (full),style,0,1.0
+dataset,xsum,Pegasus (full),style,1,0.4702
+dataset,xsum,Pegasus (full),style,2,0.3052
+dataset,xsum,Pegasus (full),style,3,0.1926
+dataset,xsum,Pegasus (slight),lexical,0,1.0
+dataset,xsum,Pegasus (slight),lexical,1,0.8661
+dataset,xsum,Pegasus (slight),lexical,2,0.784
+dataset,xsum,Pegasus (slight),lexical,3,0.7206
+dataset,xsum,Pegasus (slight),semantic,0,1.0
+dataset,xsum,Pegasus (slight),semantic,1,0.9012
+dataset,xsum,Pegasus (slight),semantic,2,0.8414
+dataset,xsum,Pegasus (slight),semantic,3,0.7933
+dataset,xsum,Pegasus (slight),structure,0,1.0
+dataset,xsum,Pegasus (slight),structure,1,0.8466
+dataset,xsum,Pegasus (slight),structure,2,0.763
+dataset,xsum,Pegasus (slight),structure,3,0.6945
+dataset,xsum,Pegasus (slight),style,0,1.0
+dataset,xsum,Pegasus (slight),style,1,0.8173
+dataset,xsum,Pegasus (slight),style,2,0.7096
+dataset,xsum,Pegasus (slight),style,3,0.6371
+dataset,yelp,All,lexical,0,1.0
+dataset,yelp,All,lexical,1,0.4661
+dataset,yelp,All,lexical,2,0.3916
+dataset,yelp,All,lexical,3,0.3459
+dataset,yelp,All,semantic,0,1.0
+dataset,yelp,All,semantic,1,0.5993
+dataset,yelp,All,semantic,2,0.5337
+dataset,yelp,All,semantic,3,0.4971
+dataset,yelp,All,structure,0,1.0
+dataset,yelp,All,structure,1,0.503
+dataset,yelp,All,structure,2,0.4356
+dataset,yelp,All,structure,3,0.3784
+dataset,yelp,All,style,0,1.0
+dataset,yelp,All,style,1,0.518
+dataset,yelp,All,style,2,0.4114
+dataset,yelp,All,style,3,0.3258
+dataset,yelp,ChatGPT,lexical,0,1.0
+dataset,yelp,ChatGPT,lexical,1,0.3584
+dataset,yelp,ChatGPT,lexical,2,0.3258
+dataset,yelp,ChatGPT,lexical,3,0.2847
+dataset,yelp,ChatGPT,semantic,0,1.0
+dataset,yelp,ChatGPT,semantic,1,0.6715
+dataset,yelp,ChatGPT,semantic,2,0.6325
+dataset,yelp,ChatGPT,semantic,3,0.6101
+dataset,yelp,ChatGPT,structure,0,1.0
+dataset,yelp,ChatGPT,structure,1,0.4676
+dataset,yelp,ChatGPT,structure,2,0.4104
+dataset,yelp,ChatGPT,structure,3,0.3786
+dataset,yelp,ChatGPT,style,0,1.0
+dataset,yelp,ChatGPT,style,1,0.5253
+dataset,yelp,ChatGPT,style,2,0.4915
+dataset,yelp,ChatGPT,style,3,0.4604
+dataset,yelp,Dipper,lexical,0,1.0
+dataset,yelp,Dipper,lexical,1,0.3148
+dataset,yelp,Dipper,lexical,2,0.2258
+dataset,yelp,Dipper,lexical,3,0.1736
+dataset,yelp,Dipper,semantic,0,1.0
+dataset,yelp,Dipper,semantic,1,0.5288
+dataset,yelp,Dipper,semantic,2,0.4355
+dataset,yelp,Dipper,semantic,3,0.3763
+dataset,yelp,Dipper,structure,0,1.0
+dataset,yelp,Dipper,structure,1,0.3274
+dataset,yelp,Dipper,structure,2,0.301
+dataset,yelp,Dipper,structure,3,0.2359
+dataset,yelp,Dipper,style,0,1.0
+dataset,yelp,Dipper,style,1,0.5303
+dataset,yelp,Dipper,style,2,0.4417
+dataset,yelp,Dipper,style,3,0.3814
+dataset,yelp,Dipper (high),lexical,0,1.0
+dataset,yelp,Dipper (high),lexical,1,0.0304
+dataset,yelp,Dipper (high),lexical,2,0.0065
+dataset,yelp,Dipper (high),lexical,3,-0.0121
+dataset,yelp,Dipper (high),semantic,0,1.0
+dataset,yelp,Dipper (high),semantic,1,-0.0405
+dataset,yelp,Dipper (high),semantic,2,-0.0894
+dataset,yelp,Dipper (high),semantic,3,-0.1151
+dataset,yelp,Dipper (high),structure,0,1.0
+dataset,yelp,Dipper (high),structure,1,0.1333
+dataset,yelp,Dipper (high),structure,2,0.0844
+dataset,yelp,Dipper (high),structure,3,0.009
+dataset,yelp,Dipper (high),style,0,1.0
+dataset,yelp,Dipper (high),style,1,-0.012
+dataset,yelp,Dipper (high),style,2,-0.1406
+dataset,yelp,Dipper (high),style,3,-0.2856
+dataset,yelp,Dipper (low),lexical,0,1.0
+dataset,yelp,Dipper (low),lexical,1,0.6495
+dataset,yelp,Dipper (low),lexical,2,0.5457
+dataset,yelp,Dipper (low),lexical,3,0.4825
+dataset,yelp,Dipper (low),semantic,0,1.0
+dataset,yelp,Dipper (low),semantic,1,0.7539
+dataset,yelp,Dipper (low),semantic,2,0.6858
+dataset,yelp,Dipper (low),semantic,3,0.6469
+dataset,yelp,Dipper (low),structure,0,1.0
+dataset,yelp,Dipper (low),structure,1,0.6542
+dataset,yelp,Dipper (low),structure,2,0.5729
+dataset,yelp,Dipper (low),structure,3,0.4985
+dataset,yelp,Dipper (low),style,0,1.0
+dataset,yelp,Dipper (low),style,1,0.7214
+dataset,yelp,Dipper (low),style,2,0.6565
+dataset,yelp,Dipper (low),style,3,0.6148
+dataset,yelp,PaLM2,lexical,0,1.0
+dataset,yelp,PaLM2,lexical,1,0.436
+dataset,yelp,PaLM2,lexical,2,0.3459
+dataset,yelp,PaLM2,lexical,3,0.313
+dataset,yelp,PaLM2,semantic,0,1.0
+dataset,yelp,PaLM2,semantic,1,0.6623
+dataset,yelp,PaLM2,semantic,2,0.5994
+dataset,yelp,PaLM2,semantic,3,0.5752
+dataset,yelp,PaLM2,structure,0,1.0
+dataset,yelp,PaLM2,structure,1,0.4829
+dataset,yelp,PaLM2,structure,2,0.3954
+dataset,yelp,PaLM2,structure,3,0.3564
+dataset,yelp,PaLM2,style,0,1.0
+dataset,yelp,PaLM2,style,1,0.5574
+dataset,yelp,PaLM2,style,2,0.4824
+dataset,yelp,PaLM2,style,3,0.4502
+dataset,yelp,Pegasus (full),lexical,0,1.0
+dataset,yelp,Pegasus (full),lexical,1,0.5752
+dataset,yelp,Pegasus (full),lexical,2,0.4726
+dataset,yelp,Pegasus (full),lexical,3,0.424
+dataset,yelp,Pegasus (full),semantic,0,1.0
+dataset,yelp,Pegasus (full),semantic,1,0.6944
+dataset,yelp,Pegasus (full),semantic,2,0.6063
+dataset,yelp,Pegasus (full),semantic,3,0.5677
+dataset,yelp,Pegasus (full),structure,0,1.0
+dataset,yelp,Pegasus (full),structure,1,0.5605
+dataset,yelp,Pegasus (full),structure,2,0.4689
+dataset,yelp,Pegasus (full),structure,3,0.4156
+dataset,yelp,Pegasus (full),style,0,1.0
+dataset,yelp,Pegasus (full),style,1,0.4509
+dataset,yelp,Pegasus (full),style,2,0.1963
+dataset,yelp,Pegasus (full),style,3,-0.0139
+dataset,yelp,Pegasus (slight),lexical,0,1.0
+dataset,yelp,Pegasus (slight),lexical,1,0.8961
+dataset,yelp,Pegasus (slight),lexical,2,0.8168
+dataset,yelp,Pegasus (slight),lexical,3,0.7538
+dataset,yelp,Pegasus (slight),semantic,0,1.0
+dataset,yelp,Pegasus (slight),semantic,1,0.9252
+dataset,yelp,Pegasus (slight),semantic,2,0.8664
+dataset,yelp,Pegasus (slight),semantic,3,0.8192
+dataset,yelp,Pegasus (slight),structure,0,1.0
+dataset,yelp,Pegasus (slight),structure,1,0.8945
+dataset,yelp,Pegasus (slight),structure,2,0.815
+dataset,yelp,Pegasus (slight),structure,3,0.7547
+dataset,yelp,Pegasus (slight),style,0,1.0
+dataset,yelp,Pegasus (slight),style,1,0.8525
+dataset,yelp,Pegasus (slight),style,2,0.7531
+dataset,yelp,Pegasus (slight),style,3,0.6757
+pooled,All,All,lexical,0,1.0
+pooled,All,All,lexical,1,0.4833
+pooled,All,All,lexical,2,0.4088
+pooled,All,All,lexical,3,0.3626
+pooled,All,All,semantic,0,1.0
+pooled,All,All,semantic,1,0.626
+pooled,All,All,semantic,2,0.567
+pooled,All,All,semantic,3,0.5316
+pooled,All,All,structure,0,1.0
+pooled,All,All,structure,1,0.5056
+pooled,All,All,structure,2,0.4311
+pooled,All,All,structure,3,0.372
+pooled,All,All,style,0,1.0
+pooled,All,All,style,1,0.5071
+pooled,All,All,style,2,0.3977
+pooled,All,All,style,3,0.3171
+pooled,All,ChatGPT,lexical,0,1.0
+pooled,All,ChatGPT,lexical,1,0.3799
+pooled,All,ChatGPT,lexical,2,0.3468
+pooled,All,ChatGPT,lexical,3,0.3076
+pooled,All,ChatGPT,semantic,0,1.0
+pooled,All,ChatGPT,semantic,1,0.6928
+pooled,All,ChatGPT,semantic,2,0.6609
+pooled,All,ChatGPT,semantic,3,0.6379
+pooled,All,ChatGPT,structure,0,1.0
+pooled,All,ChatGPT,structure,1,0.4532
+pooled,All,ChatGPT,structure,2,0.4021
+pooled,All,ChatGPT,structure,3,0.369
+pooled,All,ChatGPT,style,0,1.0
+pooled,All,ChatGPT,style,1,0.5483
+pooled,All,ChatGPT,style,2,0.5126
+pooled,All,ChatGPT,style,3,0.4834
+pooled,All,Dipper,lexical,0,1.0
+pooled,All,Dipper,lexical,1,0.3151
+pooled,All,Dipper,lexical,2,0.227
+pooled,All,Dipper,lexical,3,0.1756
+pooled,All,Dipper,semantic,0,1.0
+pooled,All,Dipper,semantic,1,0.5714
+pooled,All,Dipper,semantic,2,0.4868
+pooled,All,Dipper,semantic,3,0.4291
+pooled,All,Dipper,structure,0,1.0
+pooled,All,Dipper,structure,1,0.3187
+pooled,All,Dipper,structure,2,0.2779
+pooled,All,Dipper,structure,3,0.2177
+pooled,All,Dipper,style,0,1.0
+pooled,All,Dipper,style,1,0.5349
+pooled,All,Dipper,style,2,0.443
+pooled,All,Dipper,style,3,0.3752
+pooled,All,Dipper (high),lexical,0,1.0
+pooled,All,Dipper (high),lexical,1,0.0328
+pooled,All,Dipper (high),lexical,2,0.003
+pooled,All,Dipper (high),lexical,3,-0.0188
+pooled,All,Dipper (high),semantic,0,1.0
+pooled,All,Dipper (high),semantic,1,0.0164
+pooled,All,Dipper (high),semantic,2,-0.0276
+pooled,All,Dipper (high),semantic,3,-0.0486
+pooled,All,Dipper (high),structure,0,1.0
+pooled,All,Dipper (high),structure,1,0.1111
+pooled,All,Dipper (high),structure,2,0.0313
+pooled,All,Dipper (high),structure,3,-0.0554
+pooled,All,Dipper (high),style,0,1.0
+pooled,All,Dipper (high),style,1,-0.1436
+pooled,All,Dipper (high),style,2,-0.3404
+pooled,All,Dipper (high),style,3,-0.5324
+pooled,All,Dipper (low),lexical,0,1.0
+pooled,All,Dipper (low),lexical,1,0.6386
+pooled,All,Dipper (low),lexical,2,0.5342
+pooled,All,Dipper (low),lexical,3,0.4726
+pooled,All,Dipper (low),semantic,0,1.0
+pooled,All,Dipper (low),semantic,1,0.7753
+pooled,All,Dipper (low),semantic,2,0.7122
+pooled,All,Dipper (low),semantic,3,0.675
+pooled,All,Dipper (low),structure,0,1.0
+pooled,All,Dipper (low),structure,1,0.6442
+pooled,All,Dipper (low),structure,2,0.5579
+pooled,All,Dipper (low),structure,3,0.4896
+pooled,All,Dipper (low),style,0,1.0
+pooled,All,Dipper (low),style,1,0.7287
+pooled,All,Dipper (low),style,2,0.6617
+pooled,All,Dipper (low),style,3,0.6152
+pooled,All,PaLM2,lexical,0,1.0
+pooled,All,PaLM2,lexical,1,0.5453
+pooled,All,PaLM2,lexical,2,0.4666
+pooled,All,PaLM2,lexical,3,0.4308
+pooled,All,PaLM2,semantic,0,1.0
+pooled,All,PaLM2,semantic,1,0.7365
+pooled,All,PaLM2,semantic,2,0.6884
+pooled,All,PaLM2,semantic,3,0.6671
+pooled,All,PaLM2,structure,0,1.0
+pooled,All,PaLM2,structure,1,0.5826
+pooled,All,PaLM2,structure,2,0.5074
+pooled,All,PaLM2,structure,3,0.4669
+pooled,All,PaLM2,style,0,1.0
+pooled,All,PaLM2,style,1,0.6468
+pooled,All,PaLM2,style,2,0.5903
+pooled,All,PaLM2,style,3,0.5649
+pooled,All,Pegasus (full),lexical,0,1.0
+pooled,All,Pegasus (full),lexical,1,0.5885
+pooled,All,Pegasus (full),lexical,2,0.4819
+pooled,All,Pegasus (full),lexical,3,0.4346
+pooled,All,Pegasus (full),semantic,0,1.0
+pooled,All,Pegasus (full),semantic,1,0.6875
+pooled,All,Pegasus (full),semantic,2,0.6082
+pooled,All,Pegasus (full),semantic,3,0.573
+pooled,All,Pegasus (full),structure,0,1.0
+pooled,All,Pegasus (full),structure,1,0.5594
+pooled,All,Pegasus (full),structure,2,0.458
+pooled,All,Pegasus (full),structure,3,0.4028
+pooled,All,Pegasus (full),style,0,1.0
+pooled,All,Pegasus (full),style,1,0.4217
+pooled,All,Pegasus (full),style,2,0.2155
+pooled,All,Pegasus (full),style,3,0.1066
+pooled,All,Pegasus (slight),lexical,0,1.0
+pooled,All,Pegasus (slight),lexical,1,0.8938
+pooled,All,Pegasus (slight),lexical,2,0.8139
+pooled,All,Pegasus (slight),lexical,3,0.7497
+pooled,All,Pegasus (slight),semantic,0,1.0
+pooled,All,Pegasus (slight),semantic,1,0.9197
+pooled,All,Pegasus (slight),semantic,2,0.8595
+pooled,All,Pegasus (slight),semantic,3,0.8101
+pooled,All,Pegasus (slight),structure,0,1.0
+pooled,All,Pegasus (slight),structure,1,0.885
+pooled,All,Pegasus (slight),structure,2,0.8006
+pooled,All,Pegasus (slight),structure,3,0.7336
+pooled,All,Pegasus (slight),style,0,1.0
+pooled,All,Pegasus (slight),style,1,0.8388
+pooled,All,Pegasus (slight),style,2,0.7367
+pooled,All,Pegasus (slight),style,3,0.6513

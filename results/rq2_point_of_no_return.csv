@@ -1,0 +1,29 @@
+task,model,paraphraser,F1_T0,F1_T1,F1_T2,F1_T3,chance_f1,point_of_no_return,T1_share_of_loss,pattern
+human_vs_llm,Lexical (char n-gram SVM),ChatGPT,0.7213,0.5821,0.5778,0.5794,0.4981,T1,0.9806,sharp (mostly at T1)
+human_vs_llm,Lexical (char n-gram SVM),PaLM2,0.7213,0.5941,0.5913,0.5791,0.4981,T1,0.8943,sharp (mostly at T1)
+human_vs_llm,Lexical (char n-gram SVM),Dipper (low),0.7213,0.6458,0.639,0.628,0.4981,not reached by T3,0.8091,sharp (mostly at T1)
+human_vs_llm,Lexical (char n-gram SVM),Dipper,0.7213,0.5967,0.5782,0.5686,0.4981,T1,0.8162,sharp (mostly at T1)
+human_vs_llm,Lexical (char n-gram SVM),Dipper (high),0.7213,0.4878,0.5224,0.509,0.4981,T1,1.1001,sharp (mostly at T1)
+human_vs_llm,Lexical (char n-gram SVM),Pegasus (slight),0.7213,0.7027,0.6909,0.6765,0.4981,not reached by T3,0.4141,gradual
+human_vs_llm,Lexical (char n-gram SVM),Pegasus (full),0.7213,0.6238,0.612,0.6045,0.4981,T3,0.8346,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),ChatGPT,0.5404,0.3647,0.3548,0.3481,0.4539,T1,0.9135,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),PaLM2,0.5404,0.4826,0.481,0.4689,0.4539,T1,0.8081,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),Dipper (low),0.5404,0.497,0.4903,0.4898,0.4539,T1,0.8572,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),Dipper,0.5404,0.4757,0.4601,0.4592,0.4539,T1,0.7967,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),Dipper (high),0.5404,0.3495,0.3479,0.3636,0.4539,T1,1.0801,sharp (mostly at T1)
+human_vs_llm,Stylometric (LR),Pegasus (slight),0.5404,0.5274,0.517,0.5141,0.4539,not reached by T3,0.4943,gradual
+human_vs_llm,Stylometric (LR),Pegasus (full),0.5404,0.5053,0.4884,0.4938,0.4539,T2,0.7521,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),ChatGPT,0.6746,0.2762,0.255,0.2233,0.1425,T1,0.8827,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),PaLM2,0.6746,0.4181,0.3681,0.3538,0.1425,T2,0.7997,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),Dipper (low),0.6746,0.4604,0.4073,0.3855,0.1425,T2,0.7409,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),Dipper,0.6746,0.3366,0.2729,0.2398,0.1425,T1,0.7775,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),Dipper (high),0.6746,0.1594,0.1466,0.1316,0.1425,T1,0.9489,sharp (mostly at T1)
+source,Lexical (char n-gram SVM),Pegasus (slight),0.6746,0.6429,0.6207,0.5886,0.1425,not reached by T3,0.3689,gradual
+source,Lexical (char n-gram SVM),Pegasus (full),0.6746,0.4708,0.4215,0.4064,0.1425,T3,0.7598,sharp (mostly at T1)
+source,Stylometric (LR),ChatGPT,0.6148,0.2975,0.2714,0.253,0.1414,T1,0.8769,sharp (mostly at T1)
+source,Stylometric (LR),PaLM2,0.6148,0.3847,0.3447,0.3323,0.1414,T2,0.8145,sharp (mostly at T1)
+source,Stylometric (LR),Dipper (low),0.6148,0.4457,0.3968,0.3743,0.1414,T3,0.703,sharp (mostly at T1)
+source,Stylometric (LR),Dipper,0.6148,0.3058,0.2708,0.2514,0.1414,T1,0.8503,sharp (mostly at T1)
+source,Stylometric (LR),Dipper (high),0.6148,0.1745,0.161,0.147,0.1414,T1,0.941,sharp (mostly at T1)
+source,Stylometric (LR),Pegasus (slight),0.6148,0.5926,0.5698,0.5491,0.1414,not reached by T3,0.3369,gradual
+source,Stylometric (LR),Pegasus (full),0.6148,0.4769,0.4264,0.4122,0.1414,not reached by T3,0.6804,sharp (mostly at T1)

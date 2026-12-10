@@ -1,0 +1,15 @@
+target,held_out_dataset,accuracy,macro_f1,in_domain_accuracy
+family,cmv,0.6885,0.651,0.6944
+family,eli5,0.665,0.611,0.6738
+family,sci_gen,0.5477,0.4963,0.639
+family,tldr,0.5984,0.5682,0.6124
+family,wp,0.6832,0.5747,0.7207
+family,xsum,0.6702,0.6357,0.6877
+family,yelp,0.6598,0.5858,0.6887
+version,cmv,0.5465,0.5344,0.5603
+version,eli5,0.4936,0.4669,0.5126
+version,sci_gen,0.4783,0.453,0.5557
+version,tldr,0.4906,0.4678,0.5104
+version,wp,0.4291,0.3957,0.5093
+version,xsum,0.5297,0.5071,0.5624
+version,yelp,0.4468,0.4221,0.5175

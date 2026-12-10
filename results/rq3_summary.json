@@ -1,0 +1,66 @@
+{
+ "fingerprints": [
+  {
+   "view": "Style grain (RF, 28 features)",
+   "target": "family",
+   "accuracy": 0.6741,
+   "macro_f1": 0.6286,
+   "chance": 0.25,
+   "acc_T1": 0.6377,
+   "acc_T2": 0.6795,
+   "acc_T3": 0.7052,
+   "acc_src_Human": 0.6844,
+   "acc_src_LLM": 0.6723
+  },
+  {
+   "view": "Lexical grain (char n-gram SVM)",
+   "target": "family",
+   "accuracy": 0.8393,
+   "macro_f1": 0.8031,
+   "chance": 0.25,
+   "acc_T1": 0.8046,
+   "acc_T2": 0.846,
+   "acc_T3": 0.8672,
+   "acc_src_Human": 0.8543,
+   "acc_src_LLM": 0.8365
+  },
+  {
+   "view": "Style grain (RF, 28 features)",
+   "target": "version",
+   "accuracy": 0.5312,
+   "macro_f1": 0.5117,
+   "chance": 0.1429,
+   "acc_T1": 0.4947,
+   "acc_T2": 0.5405,
+   "acc_T3": 0.5584,
+   "acc_src_Human": 0.5294,
+   "acc_src_LLM": 0.5315
+  },
+  {
+   "view": "Lexical grain (char n-gram SVM)",
+   "target": "version",
+   "accuracy": 0.6959,
+   "macro_f1": 0.6868,
+   "chance": 0.1429,
+   "acc_T1": 0.6609,
+   "acc_T2": 0.7082,
+   "acc_T3": 0.7185,
+   "acc_src_Human": 0.7113,
+   "acc_src_LLM": 0.6931
+  }
+ ],
+ "lodo_mean_accuracy": {
+  "family": 0.6447,
+  "version": 0.4878
+ },
+ "top_style_features_family": {
+  "comma_rate": 0.1174,
+  "word_len_mean": 0.0998,
+  "sent_len_std": 0.0655,
+  "sent_len_mean": 0.0565,
+  "mattr": 0.0499,
+  "stop_ratio": 0.0492,
+  "pos_PUNCT": 0.0454,
+  "pos_AUX": 0.039
+ }
+}

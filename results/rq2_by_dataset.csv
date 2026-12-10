@@ -1,0 +1,155 @@
+dataset,paraphraser,t,macro_f1
+cmv,Original,0,0.7739
+eli5,Original,0,0.6852
+sci_gen,Original,0,0.6884
+tldr,Original,0,0.5806
+wp,Original,0,0.7525
+xsum,Original,0,0.6385
+yelp,Original,0,0.6433
+cmv,ChatGPT,1,0.28
+eli5,ChatGPT,1,0.2075
+sci_gen,ChatGPT,1,0.3146
+tldr,ChatGPT,1,0.2331
+wp,ChatGPT,1,0.313
+xsum,ChatGPT,1,0.2427
+yelp,ChatGPT,1,0.3079
+cmv,ChatGPT,2,0.2331
+eli5,ChatGPT,2,0.2004
+sci_gen,ChatGPT,2,0.2963
+tldr,ChatGPT,2,0.2288
+wp,ChatGPT,2,0.3002
+xsum,ChatGPT,2,0.2159
+yelp,ChatGPT,2,0.2749
+cmv,ChatGPT,3,0.1962
+eli5,ChatGPT,3,0.1793
+sci_gen,ChatGPT,3,0.2498
+tldr,ChatGPT,3,0.1952
+wp,ChatGPT,3,0.2587
+xsum,ChatGPT,3,0.1885
+yelp,ChatGPT,3,0.2488
+cmv,PaLM2,1,0.4025
+eli5,PaLM2,1,0.3461
+sci_gen,PaLM2,1,0.5259
+tldr,PaLM2,1,0.4001
+wp,PaLM2,1,0.4687
+xsum,PaLM2,1,0.4531
+yelp,PaLM2,1,0.3711
+cmv,PaLM2,2,0.3715
+eli5,PaLM2,2,0.292
+sci_gen,PaLM2,2,0.447
+tldr,PaLM2,2,0.3465
+wp,PaLM2,2,0.408
+xsum,PaLM2,2,0.4062
+yelp,PaLM2,2,0.3357
+cmv,PaLM2,3,0.3427
+eli5,PaLM2,3,0.2953
+sci_gen,PaLM2,3,0.4241
+tldr,PaLM2,3,0.3387
+wp,PaLM2,3,0.3949
+xsum,PaLM2,3,0.3817
+yelp,PaLM2,3,0.3229
+cmv,Dipper (low),1,0.5608
+eli5,Dipper (low),1,0.432
+sci_gen,Dipper (low),1,0.5409
+tldr,Dipper (low),1,0.4181
+wp,Dipper (low),1,0.443
+xsum,Dipper (low),1,0.3973
+yelp,Dipper (low),1,0.4738
+cmv,Dipper (low),2,0.4816
+eli5,Dipper (low),2,0.3804
+sci_gen,Dipper (low),2,0.4721
+tldr,Dipper (low),2,0.3855
+wp,Dipper (low),2,0.3835
+xsum,Dipper (low),2,0.357
+yelp,Dipper (low),2,0.4188
+cmv,Dipper (low),3,0.4664
+eli5,Dipper (low),3,0.3497
+sci_gen,Dipper (low),3,0.4649
+tldr,Dipper (low),3,0.3489
+wp,Dipper (low),3,0.3547
+xsum,Dipper (low),3,0.3441
+yelp,Dipper (low),3,0.4008
+cmv,Dipper,1,0.4089
+eli5,Dipper,1,0.3173
+sci_gen,Dipper,1,0.4129
+tldr,Dipper,1,0.3078
+wp,Dipper,1,0.2984
+xsum,Dipper,1,0.3098
+yelp,Dipper,1,0.326
+cmv,Dipper,2,0.3269
+eli5,Dipper,2,0.2799
+sci_gen,Dipper,2,0.3136
+tldr,Dipper,2,0.2395
+wp,Dipper,2,0.2639
+xsum,Dipper,2,0.2449
+yelp,Dipper,2,0.2609
+cmv,Dipper,3,0.2961
+eli5,Dipper,3,0.2297
+sci_gen,Dipper,3,0.2644
+tldr,Dipper,3,0.2226
+wp,Dipper,3,0.2283
+xsum,Dipper,3,0.2224
+yelp,Dipper,3,0.2415
+cmv,Dipper (high),1,0.1693
+eli5,Dipper (high),1,0.1642
+sci_gen,Dipper (high),1,0.145
+tldr,Dipper (high),1,0.1535
+wp,Dipper (high),1,0.1699
+xsum,Dipper (high),1,0.153
+yelp,Dipper (high),1,0.1581
+cmv,Dipper (high),2,0.1567
+eli5,Dipper (high),2,0.148
+sci_gen,Dipper (high),2,0.1142
+tldr,Dipper (high),2,0.117
+wp,Dipper (high),2,0.1531
+xsum,Dipper (high),2,0.1585
+yelp,Dipper (high),2,0.1573
+cmv,Dipper (high),3,0.1413
+eli5,Dipper (high),3,0.1523
+sci_gen,Dipper (high),3,0.1135
+tldr,Dipper (high),3,0.1114
+wp,Dipper (high),3,0.1364
+xsum,Dipper (high),3,0.1275
+yelp,Dipper (high),3,0.1244
+cmv,Pegasus (slight),1,0.751
+eli5,Pegasus (slight),1,0.6375
+sci_gen,Pegasus (slight),1,0.6608
+tldr,Pegasus (slight),1,0.5551
+wp,Pegasus (slight),1,0.7268
+xsum,Pegasus (slight),1,0.5795
+yelp,Pegasus (slight),1,0.639
+cmv,Pegasus (slight),2,0.7253
+eli5,Pegasus (slight),2,0.6244
+sci_gen,Pegasus (slight),2,0.6387
+tldr,Pegasus (slight),2,0.5307
+wp,Pegasus (slight),2,0.6954
+xsum,Pegasus (slight),2,0.5493
+yelp,Pegasus (slight),2,0.6246
+cmv,Pegasus (slight),3,0.6938
+eli5,Pegasus (slight),3,0.5734
+sci_gen,Pegasus (slight),3,0.6224
+tldr,Pegasus (slight),3,0.5019
+wp,Pegasus (slight),3,0.6626
+xsum,Pegasus (slight),3,0.5213
+yelp,Pegasus (slight),3,0.5921
+cmv,Pegasus (full),1,0.5571
+eli5,Pegasus (full),1,0.4395
+sci_gen,Pegasus (full),1,0.4857
+tldr,Pegasus (full),1,0.4175
+wp,Pegasus (full),1,0.4918
+xsum,Pegasus (full),1,0.4445
+yelp,Pegasus (full),1,0.4715
+cmv,Pegasus (full),2,0.5288
+eli5,Pegasus (full),2,0.4017
+sci_gen,Pegasus (full),2,0.4301
+tldr,Pegasus (full),2,0.3846
+wp,Pegasus (full),2,0.4188
+xsum,Pegasus (full),2,0.4009
+yelp,Pegasus (full),2,0.4078
+cmv,Pegasus (full),3,0.548
+eli5,Pegasus (full),3,0.3777
+sci_gen,Pegasus (full),3,0.4079
+tldr,Pegasus (full),3,0.3643
+wp,Pegasus (full),3,0.4056
+xsum,Pegasus (full),3,0.3863
+yelp,Pegasus (full),3,0.3881

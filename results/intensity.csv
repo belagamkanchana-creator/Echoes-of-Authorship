@@ -1,0 +1,6 @@
+version,style_ret_T3,structure_ret_T3,lexical_ret_T3,semantic_ret_T3,attr_F1_T1,attr_F1_T3,point_of_no_return,dist_to_human_T0_T3
+Dipper (low),0.6152,0.4896,0.4726,0.675,0.4604,0.3855,T2,0.847
+Dipper,0.3752,0.2177,0.1756,0.4291,0.3366,0.2398,T1,1.4769
+Dipper (high),-0.5324,-0.0554,-0.0188,-0.0486,0.1594,0.1316,T1,2.4708
+Pegasus (slight),0.6513,0.7336,0.7497,0.8101,0.6429,0.5886,not reached by T3,0.7633
+Pegasus (full),0.1066,0.4028,0.4346,0.573,0.4708,0.4064,T3,2.0074

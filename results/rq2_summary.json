@@ -1,0 +1,228 @@
+{
+ "point_of_no_return": [
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "ChatGPT",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.981
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "PaLM2",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.894
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper (low)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.809
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.816
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper (high)",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 1.1
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Pegasus (slight)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "gradual",
+   "T1_share_of_loss": 0.414
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Pegasus (full)",
+   "point_of_no_return": "T3",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.835
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "ChatGPT",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.914
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "PaLM2",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.808
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper (low)",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.857
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.797
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper (high)",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 1.08
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Pegasus (slight)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "gradual",
+   "T1_share_of_loss": 0.494
+  },
+  {
+   "task": "human_vs_llm",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Pegasus (full)",
+   "point_of_no_return": "T2",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.752
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "ChatGPT",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.883
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "PaLM2",
+   "point_of_no_return": "T2",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.8
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper (low)",
+   "point_of_no_return": "T2",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.741
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.777
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Dipper (high)",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.949
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Pegasus (slight)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "gradual",
+   "T1_share_of_loss": 0.369
+  },
+  {
+   "task": "source",
+   "model": "Lexical (char n-gram SVM)",
+   "paraphraser": "Pegasus (full)",
+   "point_of_no_return": "T3",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.76
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "ChatGPT",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.877
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "PaLM2",
+   "point_of_no_return": "T2",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.815
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper (low)",
+   "point_of_no_return": "T3",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.703
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.85
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Dipper (high)",
+   "point_of_no_return": "T1",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.941
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Pegasus (slight)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "gradual",
+   "T1_share_of_loss": 0.337
+  },
+  {
+   "task": "source",
+   "model": "Stylometric (LR)",
+   "paraphraser": "Pegasus (full)",
+   "point_of_no_return": "not reached by T3",
+   "pattern": "sharp (mostly at T1)",
+   "T1_share_of_loss": 0.68
+  }
+ ]
+}

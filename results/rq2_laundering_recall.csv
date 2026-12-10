@@ -1,0 +1,45 @@
+model,paraphraser,t,human_recall,llm_recall,share_predicted_LLM
+Stylometric (LR),Original,0,0.6545,0.6136,0.5719
+Stylometric (LR),ChatGPT,1,0.7844,0.3013,0.2881
+Stylometric (LR),ChatGPT,2,0.8036,0.2828,0.2694
+Stylometric (LR),ChatGPT,3,0.7991,0.2747,0.2633
+Stylometric (LR),PaLM2,1,0.5408,0.583,0.5659
+Stylometric (LR),PaLM2,2,0.5279,0.5855,0.5698
+Stylometric (LR),PaLM2,3,0.4921,0.58,0.57
+Stylometric (LR),Dipper (low),1,0.6777,0.5352,0.5021
+Stylometric (LR),Dipper (low),2,0.6623,0.5303,0.5003
+Stylometric (LR),Dipper (low),3,0.6523,0.5334,0.5045
+Stylometric (LR),Dipper,1,0.6733,0.5027,0.4753
+Stylometric (LR),Dipper,2,0.6302,0.4938,0.4745
+Stylometric (LR),Dipper,3,0.6071,0.5011,0.4843
+Stylometric (LR),Dipper (high),1,0.7362,0.2913,0.287
+Stylometric (LR),Dipper (high),2,0.702,0.2982,0.2982
+Stylometric (LR),Dipper (high),3,0.7141,0.3174,0.3125
+Stylometric (LR),Pegasus (slight),1,0.6424,0.598,0.5606
+Stylometric (LR),Pegasus (slight),2,0.6159,0.5923,0.5599
+Stylometric (LR),Pegasus (slight),3,0.6236,0.5843,0.552
+Stylometric (LR),Pegasus (full),1,0.606,0.5773,0.5488
+Stylometric (LR),Pegasus (full),2,0.5773,0.5615,0.5399
+Stylometric (LR),Pegasus (full),3,0.574,0.5718,0.5491
+Lexical (char n-gram SVM),Original,0,0.617,0.8779,0.8009
+Lexical (char n-gram SVM),ChatGPT,1,0.4639,0.7692,0.7332
+Lexical (char n-gram SVM),ChatGPT,2,0.4594,0.7649,0.7302
+Lexical (char n-gram SVM),ChatGPT,3,0.4582,0.768,0.733
+Lexical (char n-gram SVM),PaLM2,1,0.3219,0.8747,0.8475
+Lexical (char n-gram SVM),PaLM2,2,0.3262,0.8683,0.8414
+Lexical (char n-gram SVM),PaLM2,3,0.3019,0.866,0.8427
+Lexical (char n-gram SVM),Dipper (low),1,0.4062,0.8875,0.8418
+Lexical (char n-gram SVM),Dipper (low),2,0.3918,0.8869,0.8435
+Lexical (char n-gram SVM),Dipper (low),3,0.3808,0.8791,0.8387
+Lexical (char n-gram SVM),Dipper,1,0.3411,0.8604,0.8291
+Lexical (char n-gram SVM),Dipper,2,0.319,0.8476,0.8217
+Lexical (char n-gram SVM),Dipper,3,0.3079,0.8403,0.8172
+Lexical (char n-gram SVM),Dipper (high),1,0.3091,0.6989,0.6977
+Lexical (char n-gram SVM),Dipper (high),2,0.2903,0.7752,0.765
+Lexical (char n-gram SVM),Dipper (high),3,0.2274,0.7978,0.7939
+Lexical (char n-gram SVM),Pegasus (slight),1,0.5806,0.8722,0.8018
+Lexical (char n-gram SVM),Pegasus (slight),2,0.5486,0.8724,0.8069
+Lexical (char n-gram SVM),Pegasus (slight),3,0.521,0.868,0.8074
+Lexical (char n-gram SVM),Pegasus (full),1,0.4216,0.851,0.8086
+Lexical (char n-gram SVM),Pegasus (full),2,0.3985,0.8478,0.8095
+Lexical (char n-gram SVM),Pegasus (full),3,0.3863,0.8443,0.8084

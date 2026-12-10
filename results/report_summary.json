@@ -1,0 +1,59 @@
+{
+ "intensity": [
+  {
+   "version": "Dipper (low)",
+   "style_ret_T3": 0.6152,
+   "structure_ret_T3": 0.4896,
+   "lexical_ret_T3": 0.4726,
+   "semantic_ret_T3": 0.675,
+   "attr_F1_T1": 0.4604,
+   "attr_F1_T3": 0.3855,
+   "point_of_no_return": "T2",
+   "dist_to_human_T0_T3": 0.847
+  },
+  {
+   "version": "Dipper",
+   "style_ret_T3": 0.3752,
+   "structure_ret_T3": 0.2177,
+   "lexical_ret_T3": 0.1756,
+   "semantic_ret_T3": 0.4291,
+   "attr_F1_T1": 0.3366,
+   "attr_F1_T3": 0.2398,
+   "point_of_no_return": "T1",
+   "dist_to_human_T0_T3": 1.4769
+  },
+  {
+   "version": "Dipper (high)",
+   "style_ret_T3": -0.5324,
+   "structure_ret_T3": -0.0554,
+   "lexical_ret_T3": -0.0188,
+   "semantic_ret_T3": -0.0486,
+   "attr_F1_T1": 0.1594,
+   "attr_F1_T3": 0.1316,
+   "point_of_no_return": "T1",
+   "dist_to_human_T0_T3": 2.4708
+  },
+  {
+   "version": "Pegasus (slight)",
+   "style_ret_T3": 0.6513,
+   "structure_ret_T3": 0.7336,
+   "lexical_ret_T3": 0.7497,
+   "semantic_ret_T3": 0.8101,
+   "attr_F1_T1": 0.6429,
+   "attr_F1_T3": 0.5886,
+   "point_of_no_return": "not reached by T3",
+   "dist_to_human_T0_T3": 0.7633
+  },
+  {
+   "version": "Pegasus (full)",
+   "style_ret_T3": 0.1066,
+   "structure_ret_T3": 0.4028,
+   "lexical_ret_T3": 0.4346,
+   "semantic_ret_T3": 0.573,
+   "attr_F1_T1": 0.4708,
+   "attr_F1_T3": 0.4064,
+   "point_of_no_return": "T3",
+   "dist_to_human_T0_T3": 2.0074
+  }
+ ]
+}

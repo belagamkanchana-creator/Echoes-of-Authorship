@@ -1,0 +1,673 @@
+label,t,feature,mean_signed_shift_sd
+All,1,pos_ADJ,-0.0713
+All,1,pos_ADP,0.1013
+All,1,pos_ADV,-0.2372
+All,1,pos_AUX,0.0225
+All,1,pos_CCONJ,0.0635
+All,1,pos_DET,0.3219
+All,1,pos_INTJ,-0.0554
+All,1,pos_NOUN,-0.0526
+All,1,pos_NUM,-0.0117
+All,1,pos_PART,0.0002
+All,1,pos_PRON,0.1124
+All,1,pos_PROPN,-0.1629
+All,1,pos_PUNCT,0.1467
+All,1,pos_SCONJ,0.0505
+All,1,pos_SYM,0.3885
+All,1,pos_VERB,-0.0595
+All,1,pos_X,-0.1475
+All,1,dep_depth_mean,-0.0549
+All,1,dep_depth_max,-0.1276
+All,1,sent_len_mean,-0.0188
+All,1,sent_len_std,-0.0671
+All,1,ttr,0.0253
+All,1,mattr,-0.1116
+All,1,word_len_mean,-0.1723
+All,1,stop_ratio,0.2139
+All,1,comma_rate,0.4642
+All,1,excl_q_rate,-0.0742
+All,1,ent_rate,-0.146
+All,2,pos_ADJ,-0.0876
+All,2,pos_ADP,0.0558
+All,2,pos_ADV,-0.2848
+All,2,pos_AUX,0.0693
+All,2,pos_CCONJ,0.0241
+All,2,pos_DET,0.3394
+All,2,pos_INTJ,-0.0338
+All,2,pos_NOUN,-0.0672
+All,2,pos_NUM,0.0197
+All,2,pos_PART,0.0284
+All,2,pos_PRON,0.1319
+All,2,pos_PROPN,-0.1743
+All,2,pos_PUNCT,0.19
+All,2,pos_SCONJ,0.033
+All,2,pos_SYM,0.5999
+All,2,pos_VERB,-0.0425
+All,2,pos_X,-0.1718
+All,2,dep_depth_mean,-0.1212
+All,2,dep_depth_max,-0.2132
+All,2,sent_len_mean,-0.0694
+All,2,sent_len_std,-0.118
+All,2,ttr,0.0896
+All,2,mattr,-0.1055
+All,2,word_len_mean,-0.1866
+All,2,stop_ratio,0.2123
+All,2,comma_rate,0.4657
+All,2,excl_q_rate,-0.0457
+All,2,ent_rate,-0.1599
+All,3,pos_ADJ,-0.0987
+All,3,pos_ADP,0.018
+All,3,pos_ADV,-0.3134
+All,3,pos_AUX,0.0963
+All,3,pos_CCONJ,0.0002
+All,3,pos_DET,0.3446
+All,3,pos_INTJ,-0.0117
+All,3,pos_NOUN,-0.0818
+All,3,pos_NUM,0.0503
+All,3,pos_PART,0.0353
+All,3,pos_PRON,0.1403
+All,3,pos_PROPN,-0.1789
+All,3,pos_PUNCT,0.2354
+All,3,pos_SCONJ,0.0248
+All,3,pos_SYM,0.7255
+All,3,pos_VERB,-0.0339
+All,3,pos_X,-0.1804
+All,3,dep_depth_mean,-0.1614
+All,3,dep_depth_max,-0.2665
+All,3,sent_len_mean,-0.109
+All,3,sent_len_std,-0.1608
+All,3,ttr,0.1412
+All,3,mattr,-0.0912
+All,3,word_len_mean,-0.1838
+All,3,stop_ratio,0.1985
+All,3,comma_rate,0.463
+All,3,excl_q_rate,-0.0131
+All,3,ent_rate,-0.1585
+ChatGPT,1,pos_ADJ,0.2074
+ChatGPT,1,pos_ADP,0.1857
+ChatGPT,1,pos_ADV,-0.1834
+ChatGPT,1,pos_AUX,-0.4404
+ChatGPT,1,pos_CCONJ,-0.0388
+ChatGPT,1,pos_DET,0.1831
+ChatGPT,1,pos_INTJ,-0.1534
+ChatGPT,1,pos_NOUN,0.3794
+ChatGPT,1,pos_NUM,-0.1245
+ChatGPT,1,pos_PART,-0.095
+ChatGPT,1,pos_PRON,-0.369
+ChatGPT,1,pos_PROPN,-0.0756
+ChatGPT,1,pos_PUNCT,0.1019
+ChatGPT,1,pos_SCONJ,-0.0328
+ChatGPT,1,pos_SYM,0.1021
+ChatGPT,1,pos_VERB,0.1443
+ChatGPT,1,pos_X,-0.1857
+ChatGPT,1,dep_depth_mean,0.1872
+ChatGPT,1,dep_depth_max,-0.1027
+ChatGPT,1,sent_len_mean,-0.044
+ChatGPT,1,sent_len_std,-0.3391
+ChatGPT,1,ttr,0.2236
+ChatGPT,1,mattr,0.2045
+ChatGPT,1,word_len_mean,0.993
+ChatGPT,1,stop_ratio,-0.529
+ChatGPT,1,comma_rate,0.847
+ChatGPT,1,excl_q_rate,-0.2379
+ChatGPT,1,ent_rate,-0.0953
+ChatGPT,2,pos_ADJ,0.255
+ChatGPT,2,pos_ADP,0.1944
+ChatGPT,2,pos_ADV,-0.1886
+ChatGPT,2,pos_AUX,-0.5032
+ChatGPT,2,pos_CCONJ,-0.0322
+ChatGPT,2,pos_DET,0.1902
+ChatGPT,2,pos_INTJ,-0.1626
+ChatGPT,2,pos_NOUN,0.439
+ChatGPT,2,pos_NUM,-0.1419
+ChatGPT,2,pos_PART,-0.0851
+ChatGPT,2,pos_PRON,-0.4134
+ChatGPT,2,pos_PROPN,-0.0771
+ChatGPT,2,pos_PUNCT,0.071
+ChatGPT,2,pos_SCONJ,-0.0384
+ChatGPT,2,pos_SYM,0.1133
+ChatGPT,2,pos_VERB,0.1819
+ChatGPT,2,pos_X,-0.2033
+ChatGPT,2,dep_depth_mean,0.2127
+ChatGPT,2,dep_depth_max,-0.1196
+ChatGPT,2,sent_len_mean,-0.0351
+ChatGPT,2,sent_len_std,-0.3672
+ChatGPT,2,ttr,0.2637
+ChatGPT,2,mattr,0.2326
+ChatGPT,2,word_len_mean,1.0834
+ChatGPT,2,stop_ratio,-0.5884
+ChatGPT,2,comma_rate,0.8742
+ChatGPT,2,excl_q_rate,-0.2586
+ChatGPT,2,ent_rate,-0.1057
+ChatGPT,3,pos_ADJ,0.2931
+ChatGPT,3,pos_ADP,0.2104
+ChatGPT,3,pos_ADV,-0.1916
+ChatGPT,3,pos_AUX,-0.5683
+ChatGPT,3,pos_CCONJ,-0.0344
+ChatGPT,3,pos_DET,0.1977
+ChatGPT,3,pos_INTJ,-0.1653
+ChatGPT,3,pos_NOUN,0.4864
+ChatGPT,3,pos_NUM,-0.1488
+ChatGPT,3,pos_PART,-0.0883
+ChatGPT,3,pos_PRON,-0.4523
+ChatGPT,3,pos_PROPN,-0.0807
+ChatGPT,3,pos_PUNCT,0.0654
+ChatGPT,3,pos_SCONJ,-0.0666
+ChatGPT,3,pos_SYM,0.1203
+ChatGPT,3,pos_VERB,0.2053
+ChatGPT,3,pos_X,-0.2064
+ChatGPT,3,dep_depth_mean,0.2355
+ChatGPT,3,dep_depth_max,-0.1189
+ChatGPT,3,sent_len_mean,-0.0294
+ChatGPT,3,sent_len_std,-0.3784
+ChatGPT,3,ttr,0.2839
+ChatGPT,3,mattr,0.2469
+ChatGPT,3,word_len_mean,1.227
+ChatGPT,3,stop_ratio,-0.6626
+ChatGPT,3,comma_rate,0.9055
+ChatGPT,3,excl_q_rate,-0.2682
+ChatGPT,3,ent_rate,-0.1167
+Dipper,1,pos_ADJ,-0.0927
+Dipper,1,pos_ADP,0.1339
+Dipper,1,pos_ADV,-0.2068
+Dipper,1,pos_AUX,0.1134
+Dipper,1,pos_CCONJ,0.2098
+Dipper,1,pos_DET,0.5638
+Dipper,1,pos_INTJ,-0.0671
+Dipper,1,pos_NOUN,-0.2038
+Dipper,1,pos_NUM,-0.0655
+Dipper,1,pos_PART,-0.0921
+Dipper,1,pos_PRON,0.0985
+Dipper,1,pos_PROPN,-0.2266
+Dipper,1,pos_PUNCT,0.279
+Dipper,1,pos_SCONJ,0.0026
+Dipper,1,pos_SYM,0.0756
+Dipper,1,pos_VERB,-0.3131
+Dipper,1,pos_X,-0.1471
+Dipper,1,dep_depth_mean,-0.0232
+Dipper,1,dep_depth_max,-0.0991
+Dipper,1,sent_len_mean,0.0684
+Dipper,1,sent_len_std,-0.0045
+Dipper,1,ttr,-0.1823
+Dipper,1,mattr,-0.3476
+Dipper,1,word_len_mean,-0.5002
+Dipper,1,stop_ratio,0.5108
+Dipper,1,comma_rate,0.7108
+Dipper,1,excl_q_rate,-0.1222
+Dipper,1,ent_rate,-0.1802
+Dipper,2,pos_ADJ,-0.104
+Dipper,2,pos_ADP,0.1367
+Dipper,2,pos_ADV,-0.226
+Dipper,2,pos_AUX,0.2123
+Dipper,2,pos_CCONJ,0.2742
+Dipper,2,pos_DET,0.6552
+Dipper,2,pos_INTJ,-0.0831
+Dipper,2,pos_NOUN,-0.2604
+Dipper,2,pos_NUM,-0.0667
+Dipper,2,pos_PART,-0.1103
+Dipper,2,pos_PRON,0.1421
+Dipper,2,pos_PROPN,-0.2687
+Dipper,2,pos_PUNCT,0.2972
+Dipper,2,pos_SCONJ,-0.0102
+Dipper,2,pos_SYM,0.0339
+Dipper,2,pos_VERB,-0.3833
+Dipper,2,pos_X,-0.1916
+Dipper,2,dep_depth_mean,-0.0916
+Dipper,2,dep_depth_max,-0.1903
+Dipper,2,sent_len_mean,0.0222
+Dipper,2,sent_len_std,-0.036
+Dipper,2,ttr,-0.1537
+Dipper,2,mattr,-0.4037
+Dipper,2,word_len_mean,-0.5715
+Dipper,2,stop_ratio,0.6177
+Dipper,2,comma_rate,0.786
+Dipper,2,excl_q_rate,-0.1538
+Dipper,2,ent_rate,-0.2079
+Dipper,3,pos_ADJ,-0.1137
+Dipper,3,pos_ADP,0.1074
+Dipper,3,pos_ADV,-0.2314
+Dipper,3,pos_AUX,0.2741
+Dipper,3,pos_CCONJ,0.3096
+Dipper,3,pos_DET,0.6925
+Dipper,3,pos_INTJ,-0.0659
+Dipper,3,pos_NOUN,-0.3053
+Dipper,3,pos_NUM,-0.0558
+Dipper,3,pos_PART,-0.1173
+Dipper,3,pos_PRON,0.1821
+Dipper,3,pos_PROPN,-0.2956
+Dipper,3,pos_PUNCT,0.3337
+Dipper,3,pos_SCONJ,-0.0124
+Dipper,3,pos_SYM,0.0178
+Dipper,3,pos_VERB,-0.4135
+Dipper,3,pos_X,-0.2146
+Dipper,3,dep_depth_mean,-0.1364
+Dipper,3,dep_depth_max,-0.2279
+Dipper,3,sent_len_mean,-0.0066
+Dipper,3,sent_len_std,-0.0458
+Dipper,3,ttr,-0.1126
+Dipper,3,mattr,-0.4257
+Dipper,3,word_len_mean,-0.6165
+Dipper,3,stop_ratio,0.6775
+Dipper,3,comma_rate,0.8378
+Dipper,3,excl_q_rate,-0.1623
+Dipper,3,ent_rate,-0.2204
+Dipper (high),1,pos_ADJ,-0.5991
+Dipper (high),1,pos_ADP,0.3218
+Dipper (high),1,pos_ADV,0.0082
+Dipper (high),1,pos_AUX,-0.099
+Dipper (high),1,pos_CCONJ,0.5152
+Dipper (high),1,pos_DET,0.6814
+Dipper (high),1,pos_INTJ,0.1839
+Dipper (high),1,pos_NOUN,-0.7254
+Dipper (high),1,pos_NUM,-0.278
+Dipper (high),1,pos_PART,-0.0703
+Dipper (high),1,pos_PRON,0.9384
+Dipper (high),1,pos_PROPN,-0.3942
+Dipper (high),1,pos_PUNCT,0.7757
+Dipper (high),1,pos_SCONJ,0.1975
+Dipper (high),1,pos_SYM,-0.1509
+Dipper (high),1,pos_VERB,-0.1648
+Dipper (high),1,pos_X,-0.224
+Dipper (high),1,dep_depth_mean,-0.0453
+Dipper (high),1,dep_depth_max,-0.2247
+Dipper (high),1,sent_len_mean,0.5292
+Dipper (high),1,sent_len_std,0.3744
+Dipper (high),1,ttr,0.1618
+Dipper (high),1,mattr,-0.1384
+Dipper (high),1,word_len_mean,-1.1459
+Dipper (high),1,stop_ratio,0.9553
+Dipper (high),1,comma_rate,1.501
+Dipper (high),1,excl_q_rate,0.2883
+Dipper (high),1,ent_rate,-0.4497
+Dipper (high),2,pos_ADJ,-0.6784
+Dipper (high),2,pos_ADP,0.1638
+Dipper (high),2,pos_ADV,0.0985
+Dipper (high),2,pos_AUX,-0.1138
+Dipper (high),2,pos_CCONJ,0.4037
+Dipper (high),2,pos_DET,0.4972
+Dipper (high),2,pos_INTJ,0.4299
+Dipper (high),2,pos_NOUN,-0.8806
+Dipper (high),2,pos_NUM,-0.3463
+Dipper (high),2,pos_PART,0.0285
+Dipper (high),2,pos_PRON,1.1201
+Dipper (high),2,pos_PROPN,-0.3479
+Dipper (high),2,pos_PUNCT,1.0017
+Dipper (high),2,pos_SCONJ,0.1493
+Dipper (high),2,pos_SYM,-0.1567
+Dipper (high),2,pos_VERB,-0.0035
+Dipper (high),2,pos_X,-0.2397
+Dipper (high),2,dep_depth_mean,-0.0993
+Dipper (high),2,dep_depth_max,-0.4892
+Dipper (high),2,sent_len_mean,0.4802
+Dipper (high),2,sent_len_std,0.0892
+Dipper (high),2,ttr,0.4594
+Dipper (high),2,mattr,0.0696
+Dipper (high),2,word_len_mean,-1.1628
+Dipper (high),2,stop_ratio,0.8758
+Dipper (high),2,comma_rate,1.444
+Dipper (high),2,excl_q_rate,0.6039
+Dipper (high),2,ent_rate,-0.4677
+Dipper (high),3,pos_ADJ,-0.7524
+Dipper (high),3,pos_ADP,0.0469
+Dipper (high),3,pos_ADV,0.1126
+Dipper (high),3,pos_AUX,-0.1323
+Dipper (high),3,pos_CCONJ,0.3382
+Dipper (high),3,pos_DET,0.3968
+Dipper (high),3,pos_INTJ,0.5886
+Dipper (high),3,pos_NOUN,-0.9999
+Dipper (high),3,pos_NUM,-0.3581
+Dipper (high),3,pos_PART,0.0378
+Dipper (high),3,pos_PRON,1.1894
+Dipper (high),3,pos_PROPN,-0.291
+Dipper (high),3,pos_PUNCT,1.2404
+Dipper (high),3,pos_SCONJ,0.1645
+Dipper (high),3,pos_SYM,-0.1577
+Dipper (high),3,pos_VERB,0.0686
+Dipper (high),3,pos_X,-0.229
+Dipper (high),3,dep_depth_mean,-0.206
+Dipper (high),3,dep_depth_max,-0.7596
+Dipper (high),3,sent_len_mean,0.3556
+Dipper (high),3,sent_len_std,-0.2071
+Dipper (high),3,ttr,0.6942
+Dipper (high),3,mattr,0.245
+Dipper (high),3,word_len_mean,-1.1652
+Dipper (high),3,stop_ratio,0.7867
+Dipper (high),3,comma_rate,1.4199
+Dipper (high),3,excl_q_rate,0.8832
+Dipper (high),3,ent_rate,-0.4225
+Dipper (low),1,pos_ADJ,-0.0066
+Dipper (low),1,pos_ADP,0.0353
+Dipper (low),1,pos_ADV,-0.181
+Dipper (low),1,pos_AUX,-0.0527
+Dipper (low),1,pos_CCONJ,0.1443
+Dipper (low),1,pos_DET,0.2733
+Dipper (low),1,pos_INTJ,-0.0397
+Dipper (low),1,pos_NOUN,-0.0561
+Dipper (low),1,pos_NUM,-0.0291
+Dipper (low),1,pos_PART,-0.088
+Dipper (low),1,pos_PRON,0.0373
+Dipper (low),1,pos_PROPN,-0.1144
+Dipper (low),1,pos_PUNCT,0.1692
+Dipper (low),1,pos_SCONJ,0.008
+Dipper (low),1,pos_SYM,0.1011
+Dipper (low),1,pos_VERB,-0.0969
+Dipper (low),1,pos_X,-0.1043
+Dipper (low),1,dep_depth_mean,0.0026
+Dipper (low),1,dep_depth_max,0.0151
+Dipper (low),1,sent_len_mean,-0.0117
+Dipper (low),1,sent_len_std,-0.0636
+Dipper (low),1,ttr,-0.1089
+Dipper (low),1,mattr,-0.1933
+Dipper (low),1,word_len_mean,-0.2235
+Dipper (low),1,stop_ratio,0.196
+Dipper (low),1,comma_rate,0.4268
+Dipper (low),1,excl_q_rate,-0.0827
+Dipper (low),1,ent_rate,-0.0716
+Dipper (low),2,pos_ADJ,0.0024
+Dipper (low),2,pos_ADP,0.0359
+Dipper (low),2,pos_ADV,-0.2426
+Dipper (low),2,pos_AUX,-0.0335
+Dipper (low),2,pos_CCONJ,0.2109
+Dipper (low),2,pos_DET,0.3563
+Dipper (low),2,pos_INTJ,-0.0487
+Dipper (low),2,pos_NOUN,-0.0681
+Dipper (low),2,pos_NUM,-0.0247
+Dipper (low),2,pos_PART,-0.1226
+Dipper (low),2,pos_PRON,0.0495
+Dipper (low),2,pos_PROPN,-0.1302
+Dipper (low),2,pos_PUNCT,0.1725
+Dipper (low),2,pos_SCONJ,0.0111
+Dipper (low),2,pos_SYM,0.0982
+Dipper (low),2,pos_VERB,-0.1418
+Dipper (low),2,pos_X,-0.1385
+Dipper (low),2,dep_depth_mean,-0.0008
+Dipper (low),2,dep_depth_max,-0.0025
+Dipper (low),2,sent_len_mean,-0.0111
+Dipper (low),2,sent_len_std,-0.0562
+Dipper (low),2,ttr,-0.1104
+Dipper (low),2,mattr,-0.2505
+Dipper (low),2,word_len_mean,-0.2705
+Dipper (low),2,stop_ratio,0.2558
+Dipper (low),2,comma_rate,0.5263
+Dipper (low),2,excl_q_rate,-0.1122
+Dipper (low),2,ent_rate,-0.0749
+Dipper (low),3,pos_ADJ,0.007
+Dipper (low),3,pos_ADP,0.0346
+Dipper (low),3,pos_ADV,-0.2777
+Dipper (low),3,pos_AUX,-0.0226
+Dipper (low),3,pos_CCONJ,0.2525
+Dipper (low),3,pos_DET,0.3977
+Dipper (low),3,pos_INTJ,-0.0511
+Dipper (low),3,pos_NOUN,-0.0735
+Dipper (low),3,pos_NUM,-0.016
+Dipper (low),3,pos_PART,-0.1391
+Dipper (low),3,pos_PRON,0.0541
+Dipper (low),3,pos_PROPN,-0.1373
+Dipper (low),3,pos_PUNCT,0.1721
+Dipper (low),3,pos_SCONJ,0.014
+Dipper (low),3,pos_SYM,0.097
+Dipper (low),3,pos_VERB,-0.1679
+Dipper (low),3,pos_X,-0.1509
+Dipper (low),3,dep_depth_mean,0.0534
+Dipper (low),3,dep_depth_max,-0.0094
+Dipper (low),3,sent_len_mean,0.0098
+Dipper (low),3,sent_len_std,-0.0521
+Dipper (low),3,ttr,-0.0981
+Dipper (low),3,mattr,-0.2789
+Dipper (low),3,word_len_mean,-0.295
+Dipper (low),3,stop_ratio,0.2849
+Dipper (low),3,comma_rate,0.5693
+Dipper (low),3,excl_q_rate,-0.1311
+Dipper (low),3,ent_rate,-0.0705
+PaLM2,1,pos_ADJ,0.0425
+PaLM2,1,pos_ADP,-0.0634
+PaLM2,1,pos_ADV,-0.2708
+PaLM2,1,pos_AUX,0.0667
+PaLM2,1,pos_CCONJ,0.0506
+PaLM2,1,pos_DET,0.1281
+PaLM2,1,pos_INTJ,-0.1562
+PaLM2,1,pos_NOUN,0.0757
+PaLM2,1,pos_NUM,-0.066
+PaLM2,1,pos_PART,0.0262
+PaLM2,1,pos_PRON,-0.085
+PaLM2,1,pos_PROPN,-0.0464
+PaLM2,1,pos_PUNCT,0.1575
+PaLM2,1,pos_SCONJ,0.0727
+PaLM2,1,pos_SYM,0.1855
+PaLM2,1,pos_VERB,-0.0481
+PaLM2,1,pos_X,-0.1244
+PaLM2,1,dep_depth_mean,0.057
+PaLM2,1,dep_depth_max,-0.1704
+PaLM2,1,sent_len_mean,-0.0785
+PaLM2,1,sent_len_std,-0.2686
+PaLM2,1,ttr,0.0687
+PaLM2,1,mattr,-0.0585
+PaLM2,1,word_len_mean,0.1574
+PaLM2,1,stop_ratio,-0.0772
+PaLM2,1,comma_rate,0.3701
+PaLM2,1,excl_q_rate,-0.2325
+PaLM2,1,ent_rate,-0.0438
+PaLM2,2,pos_ADJ,0.0555
+PaLM2,2,pos_ADP,-0.0655
+PaLM2,2,pos_ADV,-0.3308
+PaLM2,2,pos_AUX,0.0621
+PaLM2,2,pos_CCONJ,0.0515
+PaLM2,2,pos_DET,0.1648
+PaLM2,2,pos_INTJ,-0.1756
+PaLM2,2,pos_NOUN,0.1244
+PaLM2,2,pos_NUM,-0.0779
+PaLM2,2,pos_PART,0.0262
+PaLM2,2,pos_PRON,-0.1261
+PaLM2,2,pos_PROPN,-0.0532
+PaLM2,2,pos_PUNCT,0.1641
+PaLM2,2,pos_SCONJ,0.0856
+PaLM2,2,pos_SYM,0.2008
+PaLM2,2,pos_VERB,-0.0484
+PaLM2,2,pos_X,-0.1399
+PaLM2,2,dep_depth_mean,0.0907
+PaLM2,2,dep_depth_max,-0.1889
+PaLM2,2,sent_len_mean,-0.0623
+PaLM2,2,sent_len_std,-0.3008
+PaLM2,2,ttr,0.0985
+PaLM2,2,mattr,-0.059
+PaLM2,2,word_len_mean,0.2486
+PaLM2,2,stop_ratio,-0.1194
+PaLM2,2,comma_rate,0.4153
+PaLM2,2,excl_q_rate,-0.2622
+PaLM2,2,ent_rate,-0.0521
+PaLM2,3,pos_ADJ,0.0664
+PaLM2,3,pos_ADP,-0.0588
+PaLM2,3,pos_ADV,-0.3567
+PaLM2,3,pos_AUX,0.0499
+PaLM2,3,pos_CCONJ,0.0483
+PaLM2,3,pos_DET,0.1839
+PaLM2,3,pos_INTJ,-0.178
+PaLM2,3,pos_NOUN,0.1561
+PaLM2,3,pos_NUM,-0.0863
+PaLM2,3,pos_PART,0.0261
+PaLM2,3,pos_PRON,-0.1463
+PaLM2,3,pos_PROPN,-0.0538
+PaLM2,3,pos_PUNCT,0.1597
+PaLM2,3,pos_SCONJ,0.0851
+PaLM2,3,pos_SYM,0.2089
+PaLM2,3,pos_VERB,-0.0566
+PaLM2,3,pos_X,-0.1484
+PaLM2,3,dep_depth_mean,0.1077
+PaLM2,3,dep_depth_max,-0.1936
+PaLM2,3,sent_len_mean,-0.0558
+PaLM2,3,sent_len_std,-0.312
+PaLM2,3,ttr,0.1095
+PaLM2,3,mattr,-0.0595
+PaLM2,3,word_len_mean,0.2892
+PaLM2,3,stop_ratio,-0.1406
+PaLM2,3,comma_rate,0.4291
+PaLM2,3,excl_q_rate,-0.2781
+PaLM2,3,ent_rate,-0.0564
+Pegasus (full),1,pos_ADJ,-0.025
+Pegasus (full),1,pos_ADP,0.0628
+Pegasus (full),1,pos_ADV,-0.6805
+Pegasus (full),1,pos_AUX,0.454
+Pegasus (full),1,pos_CCONJ,-0.3604
+Pegasus (full),1,pos_DET,0.3216
+Pegasus (full),1,pos_INTJ,-0.1374
+Pegasus (full),1,pos_NOUN,0.1568
+Pegasus (full),1,pos_NUM,0.3791
+Pegasus (full),1,pos_PART,0.2598
+Pegasus (full),1,pos_PRON,0.1101
+Pegasus (full),1,pos_PROPN,-0.2184
+Pegasus (full),1,pos_PUNCT,-0.3745
+Pegasus (full),1,pos_SCONJ,0.0796
+Pegasus (full),1,pos_SYM,1.9075
+Pegasus (full),1,pos_VERB,0.0633
+Pegasus (full),1,pos_X,-0.2036
+Pegasus (full),1,dep_depth_mean,-0.4261
+Pegasus (full),1,dep_depth_max,-0.2547
+Pegasus (full),1,sent_len_mean,-0.4693
+Pegasus (full),1,sent_len_std,-0.1644
+Pegasus (full),1,ttr,0.0089
+Pegasus (full),1,mattr,-0.203
+Pegasus (full),1,word_len_mean,-0.3505
+Pegasus (full),1,stop_ratio,0.319
+Pegasus (full),1,comma_rate,-0.513
+Pegasus (full),1,excl_q_rate,-0.1365
+Pegasus (full),1,ent_rate,-0.142
+Pegasus (full),2,pos_ADJ,-0.1058
+Pegasus (full),2,pos_ADP,-0.1083
+Pegasus (full),2,pos_ADV,-0.8373
+Pegasus (full),2,pos_AUX,0.6496
+Pegasus (full),2,pos_CCONJ,-0.5846
+Pegasus (full),2,pos_DET,0.3563
+Pegasus (full),2,pos_INTJ,-0.1586
+Pegasus (full),2,pos_NOUN,0.1502
+Pegasus (full),2,pos_NUM,0.611
+Pegasus (full),2,pos_PART,0.3455
+Pegasus (full),2,pos_PRON,0.0742
+Pegasus (full),2,pos_PROPN,-0.2407
+Pegasus (full),2,pos_PUNCT,-0.2433
+Pegasus (full),2,pos_SCONJ,0.005
+Pegasus (full),2,pos_SYM,3.0496
+Pegasus (full),2,pos_VERB,0.087
+Pegasus (full),2,pos_X,-0.2082
+Pegasus (full),2,dep_depth_mean,-0.716
+Pegasus (full),2,dep_depth_max,-0.395
+Pegasus (full),2,sent_len_mean,-0.6507
+Pegasus (full),2,sent_len_std,-0.1382
+Pegasus (full),2,ttr,0.0498
+Pegasus (full),2,mattr,-0.253
+Pegasus (full),2,word_len_mean,-0.4228
+Pegasus (full),2,stop_ratio,0.2656
+Pegasus (full),2,comma_rate,-0.5979
+Pegasus (full),2,excl_q_rate,-0.1266
+Pegasus (full),2,ent_rate,-0.1454
+Pegasus (full),3,pos_ADJ,-0.1383
+Pegasus (full),3,pos_ADP,-0.2303
+Pegasus (full),3,pos_ADV,-0.8825
+Pegasus (full),3,pos_AUX,0.7768
+Pegasus (full),3,pos_CCONJ,-0.69
+Pegasus (full),3,pos_DET,0.3459
+Pegasus (full),3,pos_INTJ,-0.1613
+Pegasus (full),3,pos_NOUN,0.1242
+Pegasus (full),3,pos_NUM,0.765
+Pegasus (full),3,pos_PART,0.3692
+Pegasus (full),3,pos_PRON,0.0634
+Pegasus (full),3,pos_PROPN,-0.26
+Pegasus (full),3,pos_PUNCT,-0.1633
+Pegasus (full),3,pos_SCONJ,-0.0416
+Pegasus (full),3,pos_SYM,3.5933
+Pegasus (full),3,pos_VERB,0.1028
+Pegasus (full),3,pos_X,-0.2055
+Pegasus (full),3,dep_depth_mean,-0.8489
+Pegasus (full),3,dep_depth_max,-0.4135
+Pegasus (full),3,sent_len_mean,-0.7217
+Pegasus (full),3,sent_len_std,-0.0953
+Pegasus (full),3,ttr,0.0776
+Pegasus (full),3,mattr,-0.2682
+Pegasus (full),3,word_len_mean,-0.4581
+Pegasus (full),3,stop_ratio,0.2289
+Pegasus (full),3,comma_rate,-0.6577
+Pegasus (full),3,excl_q_rate,-0.1175
+Pegasus (full),3,ent_rate,-0.1392
+Pegasus (slight),1,pos_ADJ,-0.0055
+Pegasus (slight),1,pos_ADP,0.0125
+Pegasus (slight),1,pos_ADV,-0.1438
+Pegasus (slight),1,pos_AUX,0.0986
+Pegasus (slight),1,pos_CCONJ,-0.0801
+Pegasus (slight),1,pos_DET,0.0728
+Pegasus (slight),1,pos_INTJ,-0.0287
+Pegasus (slight),1,pos_NOUN,0.0329
+Pegasus (slight),1,pos_NUM,0.0883
+Pegasus (slight),1,pos_PART,0.0557
+Pegasus (slight),1,pos_PRON,0.024
+Pegasus (slight),1,pos_PROPN,-0.0534
+Pegasus (slight),1,pos_PUNCT,-0.0771
+Pegasus (slight),1,pos_SCONJ,0.0221
+Pegasus (slight),1,pos_SYM,0.4421
+Pegasus (slight),1,pos_VERB,0.0096
+Pegasus (slight),1,pos_X,-0.0384
+Pegasus (slight),1,dep_depth_mean,-0.1169
+Pegasus (slight),1,dep_depth_max,-0.0584
+Pegasus (slight),1,sent_len_mean,-0.1311
+Pegasus (slight),1,sent_len_std,-0.0262
+Pegasus (slight),1,ttr,0.0124
+Pegasus (slight),1,mattr,-0.0313
+Pegasus (slight),1,word_len_mean,-0.0766
+Pegasus (slight),1,stop_ratio,0.0711
+Pegasus (slight),1,comma_rate,-0.1074
+Pegasus (slight),1,excl_q_rate,-0.0218
+Pegasus (slight),1,ent_rate,-0.0315
+Pegasus (slight),2,pos_ADJ,-0.0136
+Pegasus (slight),2,pos_ADP,0.0164
+Pegasus (slight),2,pos_ADV,-0.2652
+Pegasus (slight),2,pos_AUX,0.1841
+Pegasus (slight),2,pos_CCONJ,-0.1521
+Pegasus (slight),2,pos_DET,0.1277
+Pegasus (slight),2,pos_INTJ,-0.0544
+Pegasus (slight),2,pos_NOUN,0.0603
+Pegasus (slight),2,pos_NUM,0.1635
+Pegasus (slight),2,pos_PART,0.1056
+Pegasus (slight),2,pos_PRON,0.0379
+Pegasus (slight),2,pos_PROPN,-0.0906
+Pegasus (slight),2,pos_PUNCT,-0.1298
+Pegasus (slight),2,pos_SCONJ,0.0286
+Pegasus (slight),2,pos_SYM,0.7663
+Pegasus (slight),2,pos_VERB,0.0208
+Pegasus (slight),2,pos_X,-0.0739
+Pegasus (slight),2,dep_depth_mean,-0.2138
+Pegasus (slight),2,dep_depth_max,-0.1005
+Pegasus (slight),2,sent_len_mean,-0.2285
+Pegasus (slight),2,sent_len_std,-0.0384
+Pegasus (slight),2,ttr,0.0209
+Pegasus (slight),2,mattr,-0.0619
+Pegasus (slight),2,word_len_mean,-0.1407
+Pegasus (slight),2,stop_ratio,0.1214
+Pegasus (slight),2,comma_rate,-0.1999
+Pegasus (slight),2,excl_q_rate,-0.0457
+Pegasus (slight),2,ent_rate,-0.0567
+Pegasus (slight),3,pos_ADJ,-0.0257
+Pegasus (slight),3,pos_ADP,0.0037
+Pegasus (slight),3,pos_ADV,-0.3635
+Pegasus (slight),3,pos_AUX,0.2605
+Pegasus (slight),3,pos_CCONJ,-0.2169
+Pegasus (slight),3,pos_DET,0.17
+Pegasus (slight),3,pos_INTJ,-0.0693
+Pegasus (slight),3,pos_NOUN,0.0797
+Pegasus (slight),3,pos_NUM,0.227
+Pegasus (slight),3,pos_PART,0.1462
+Pegasus (slight),3,pos_PRON,0.049
+Pegasus (slight),3,pos_PROPN,-0.1217
+Pegasus (slight),3,pos_PUNCT,-0.1611
+Pegasus (slight),3,pos_SCONJ,0.0308
+Pegasus (slight),3,pos_SYM,1.0867
+Pegasus (slight),3,pos_VERB,0.0331
+Pegasus (slight),3,pos_X,-0.1007
+Pegasus (slight),3,dep_depth_mean,-0.3003
+Pegasus (slight),3,dep_depth_max,-0.1321
+Pegasus (slight),3,sent_len_mean,-0.31
+Pegasus (slight),3,sent_len_std,-0.0537
+Pegasus (slight),3,ttr,0.0291
+Pegasus (slight),3,mattr,-0.0868
+Pegasus (slight),3,word_len_mean,-0.1925
+Pegasus (slight),3,stop_ratio,0.1549
+Pegasus (slight),3,comma_rate,-0.2714
+Pegasus (slight),3,excl_q_rate,-0.0612
+Pegasus (slight),3,ent_rate,-0.0756

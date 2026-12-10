@@ -1,0 +1,15 @@
+{
+ "pca_variance": [
+  0.169,
+  0.096
+ ],
+ "dispersion_ratio_T3_human_src": {
+  "ChatGPT": 0.858,
+  "PaLM2": 0.942,
+  "Dipper (low)": 0.973,
+  "Dipper": 0.969,
+  "Dipper (high)": 1.302,
+  "Pegasus (slight)": 1.039,
+  "Pegasus (full)": 1.204
+ }
+}
