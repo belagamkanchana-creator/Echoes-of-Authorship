@@ -1,6 +1,53 @@
-# Echoes of Authorship: Unmasking the Machine in Paraphrased Text
+Echoes of Authorship: Unmasking the Machine in Paraphrased Text
 
-A Ship of Theseus study of iterative LLM paraphrasing: **T0 → T1 → T2 → T3**.
+What happens to a writer's identity when AI paraphrases their text again and again?
+
+This project applies the Ship of Theseus paradox to text. If every "plank" of a document (its words, punctuation, sentence rhythm and structure) is gradually replaced by an AI paraphraser, is it still the same text, and who is its author?
+
+We measure how fast an author's stylistic DNA is replaced while the meaning (the "hull") is kept, across three rounds of paraphrasing (T0 → T1 → T2 → T3).
+
+Data
+
+The Ship of Theseus paraphrased corpus (Tripto et al., ACL 2024):
+
+7 datasets: xsum, tldr, sci_gen, cmv, wp, eli5, yelp
+7 original sources: Human and 6 LLMs
+7 paraphraser versions, each applied 3 times: ChatGPT, PaLM2, Dipper (low / default / high), Pegasus (slight / full)
+419,953 texts analysed in total
+
+The corpus is not stored in this repo. The notebook downloads it automatically from https://github.com/tripto03/Ship_of_theseus_paraphrased_copus.
+
+Research questions and findings
+Question	Finding
+RQ1. Style vs. content decay: which planks are replaced first?	Style goes first. After 3 passes, style keeps 0.20 of the original, while meaning keeps 0.69. Comma rate, sentence-length variation, punctuation and word length are replaced first. The sentence skeleton (syntax) changes as much as the words.
+RQ2. The point of no return: when is the original author lost?	At the first paraphrase (T1). Authorship attribution drops sharply, with 68–95% of the loss happening at T1.
+RQ3. Paraphraser fingerprints: can we tell which AI did the rewriting?	Yes. The model family is identified 84% of the time (chance: 25%), and 67% from style features alone. The fingerprint grows stronger with every pass.
+
+Our conclusion: paraphrasing keeps the author's ideas but replaces their voice with the machine's. Authorship splits: the human remains the author of the content, and the AI becomes the author of the form.
+
+All results are on one retention scale: 1 = identical to the original, 0 = as different as an unrelated text.
+
+Repository contents
+File / folder	What it is
+ship_of_theseus_audit (1).ipynb	The full pipeline: data loading, 28 stylometric features, similarity metrics (BLEU, ROUGE, SBERT, BERTScore), and the RQ1, RQ2 and RQ3 analyses, with outputs
+results/	All result tables (CSV) and FINDINGS.md with the headline numbers
+figures/	All charts: decay curves, feature fragility, identity trajectory (PCA, t-SNE), attribution and fingerprint plots
+Decay_Dashboard.py	Interactive Streamlit dashboard
+How to run
+The notebook
+Open the notebook in Google Colab and set Runtime → Change runtime type → T4 GPU.
+Click Runtime → Run all.
+
+The first full run takes several hours (spaCy parsing of ~420k texts). Progress is cached, so later runs are much faster. For a quick test, set KEYS_PER_DATASET = 60 in the Settings cell.
+
+The Decay Dashboard
+bash
+pip install streamlit plotly spacy pandas numpy
+python -m spacy download en_core_web_sm
+git clone --depth 1 https://github.com/tripto03/Ship_of_theseus_paraphrased_copus.git
+streamlit run Decay_Dashboard.py --server.fileWatcherType none
+Style-Drift (live): pick any document and compare its original (T0) with its paraphrases side by side, with changed words highlighted, a style-drift chart and the document's own decay curve.
+Other tabs: the corpus-wide results for RQ1, RQ2 and RQ3, read from results/ and figures/.
 
 ## Team
 
@@ -8,79 +55,3 @@ A Ship of Theseus study of iterative LLM paraphrasing: **T0 → T1 → T2 → T3
 - Kanchana Mala Belagum ([@belagamkanchana-creator](https://github.com/belagamkanchana-creator))
 - Dhanush Murdur Hemath 
 - Mansa Vijay Patidar ([@MansaPatidar1](https://github.com/MansaPatidar1))
-
-## Data
-
-All 7 datasets are copied unchanged from [tripto03/Ship_of_theseus_paraphrased_copus](https://github.com/tripto03/Ship_of_theseus_paraphrased_copus), released with Tripto et al., [*A Ship of Theseus: Curious Cases of Paraphrasing in LLM-Generated Texts*](https://aclanthology.org/2024.acl-long.357/) (ACL 2024).
-
-| Folder | Domain |
-|---|---|
-| `data/xsum/` | News (**primary**) |
-| `data/yelp/` | Reviews (**secondary**) |
-| `data/eli5/` | Q&A explanations |
-| `data/cmv/` | Reddit debates |
-| `data/tldr/` | Tech news |
-| `data/wp/` | Stories |
-| `data/sci_gen/` | Science abstracts |
-
-Each folder has two files:
-
-- `<name>_train.csv`: original texts (T0). Columns: `source, key, text`.
-- `<name>_paraphrased.csv`: texts at T0–T3. Columns: `source, key, text, version_name`.
-
-**source:** Human, or one of 6 LLMs (OpenAI, PaLM, LLAMA, Tsinghua, BigScience, Eleuther-AI).
-
-**version_name:** `original` = T0, `chatgpt` = T1, `chatgpt_chatgpt` = T2, `chatgpt_chatgpt_chatgpt` = T3. The same pattern applies to `palm`, `dipper`, `dipper(low)`, `dipper(high)`, `pegasus(full)` and `pegasus(slight)`.
-## How to run.
-```
-pip install -r requirements.txt
-python -m spacy download en_core_web_sm
-python selftest.py
-python run_experiments.py lexical    # BLEU / ROUGE, all documents
-python run_experiments.py style      # stylometric features, all documents
-python run_experiments.py semantic   # SBERT + BERTScore (sampled)
-python run_experiments.py syntax     # POS + dependency depth (sampled)
-
-```
-Then run the notebooks in `notebooks/`: 01 data exploration, 02 baseline similarity, 03 stylometry.
-The corpus CSVs live in `data/<name>/`; results are written to `experiments/` and `figures/`.
-
-
-## Where each Project Update 1 requirement lives
-
-| Requirement | Where |
-|---|---|
-| Corpus ingestion and 3 EDA observations | `notebooks/01_data_exploration.ipynb` (section 10: text shrinks, uneven source coverage, incomplete PaLM chains) |
-| Similarity baseline: T0 vs T1, T2, T3 for the 4 paraphrasers, BLEU/ROUGE vs BERTScore | `notebooks/02_baseline_similarity.ipynb` (section 3) and `figures/baseline_table_4_paraphrasers.png` |
-| Linguistic delta: style and wording vs meaning | `notebooks/03_stylometry_analysis.ipynb` (section 5) and `figures/decay_curves/rq1_style_vs_content.png` |
-| Technical stack and dependency-depth plan | the section below |
-| Next steps (Phase II stylometric audit) | the last section below |
-
-## Technical stack
-- **Python 3.13**, installed with `pip install -r requirements.txt`, plus the spaCy model: `python -m spacy download en_core_web_sm`.
-- **pandas / numpy** for the corpus, **matplotlib** for figures, **Jupyter** notebooks for the analysis.
-- **BLEU and ROUGE-1/2/L** (lexical): implemented in `src/similarity/lexical.py`; notebook 02 (section 8) checks them against `rouge-score` and `sacrebleu`.
-- **SBERT** (`all-MiniLM-L6-v2`) and **BERTScore** (`distilbert-base-uncased`) for meaning: `src/similarity/semantic.py`.
-- **spaCy** (`en_core_web_sm`) for POS tags and dependency parses: `src/features/syntactic.py`.
-
-### Handling the iterative datasets
-- Every dataset folder has `<name>_paraphrased.csv`. `version_name` (for example `chatgpt_chatgpt`) is parsed into the paraphraser variant and the round (T0 to T3) in `src/data/load_data.py`.
-- A *chain* is one (document, source, paraphraser variant). `src/data/chains.py` keeps only complete chains (T0, T1, T2 and T3 all present), so a drop at T3 never comes from missing documents.
-- Train/validation/test splits are made by document `key` (`src/data/split_data.py`), because all sources and rounds share a key. A leakage check runs on every dataset.
-- `run_experiments.py` processes one dataset at a time and saves a CSV per dataset, so a long run can be stopped and resumed.
-- BLEU, ROUGE and the stylometric features use all documents. SBERT, BERTScore and spaCy use a fixed random sample per dataset (same seed, nested samples) and the first 200 words of each text; the sizes are set in `src/utils/config.py`.
-- BERTScore and SBERT are rescaled with a floor, the score between two unrelated original texts, because raw BERTScore stays high even for unrelated text.
-
-### Plan for extracting dependency depths
-1. Parse each text with spaCy (`en_core_web_sm`, parser enabled, NER and lemmatizer disabled).
-2. The depth of a token is the number of steps from the token to the root of its sentence. The depth of a sentence is its deepest token.
-3. Two features per text: `dep_depth_mean` (mean sentence depth) and `dep_depth_token_mean` (mean token depth). POS tag shares (17 universal tags) are extracted in the same pass.
-4. Run with `python run_experiments.py syntax`. Results are analysed in notebook 03 (section 4): shift from T0 to T3 per round and per paraphraser.
-5. In Phase II these features join the other style features for the attribution and paraphraser-identification classifiers.
-
-## Next steps: Phase II stylometric audit
-- **Weeks 7-8:** complete the normalised style feature set (POS distributions, dependency depth, type-token ratio, punctuation, sentence-length variance), run SBERT and BERTScore on larger samples, and finish the style-vs-meaning decay comparison (RQ1).
-- **Weeks 9-10:** seven-class source attribution trained on T0 only, with class weights and macro-F1 because the sources are imbalanced, tested on T1 to T3 to find where identity is lost (RQ2).
-- **Week 11:** paraphraser identification with a confusion matrix and feature importance (RQ3).
-- **Weeks 12-14:** error analysis, a t-SNE trajectory backed by centroid distances, the final paper with limitations, and a decay dashboard if time permits.
-
